@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="0" x2="1375" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#28372E"/><stop offset="1" stop-color="#101410"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(552 359 -390 600 1001 130)" gradientUnits="userSpaceOnUse"><stop stop-color="#A7CB70" stop-opacity=".24"/><stop offset="1" stop-color="#A7CB70" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse"><path d="M45 0H0V45" stroke="#EEE" stroke-opacity=".05"/></pattern>
+    <filter id="blur" x="639" y="157" width="631" height="647" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1400v900H0z"/><path fill="url(#glow)" d="M0 0h1400v900H0z"/><path fill="url(#grid)" d="M0 0h1400v900H0z"/>
+  <circle cx="1145" cy="189" r="220" stroke="#C7F26A" stroke-opacity=".18"/><circle cx="1145" cy="189" r="162" stroke="#C7F26A" stroke-opacity=".12"/>
+  <path d="M744 467c74-112 191-156 365-143" stroke="#C7F26A" stroke-opacity=".3" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 22"/>
+  <path d="M809 654c115-28 186-101 217-216" stroke="#C7F26A" stroke-opacity=".23" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 20"/>
+  <circle cx="743" cy="468" r="15" fill="#C7F26A"/><circle cx="1176" cy="324" r="10" fill="#C7F26A"/><circle cx="1026" cy="438" r="13" fill="#C7F26A"/>
+  <circle cx="743" cy="468" r="28" stroke="#C7F26A" stroke-opacity=".32"/><circle cx="1026" cy="438" r="28" stroke="#C7F26A" stroke-opacity=".32"/>
+  <rect x="186" y="145" width="559" height="610" rx="25" fill="#000" fill-opacity=".44" filter="url(#blur)"/>
+  <rect x="198" y="119" width="550" height="660" rx="26" fill="#F3F4EC"/>
+  <rect x="198" y="119" width="550" height="660" rx="26" stroke="#FFF" stroke-opacity=".44" stroke-width="2"/>
+  <path d="M198 145a26 26 0 0 1 26-26h498a26 26 0 0 1 26 26v43H198v-43Z" fill="#F8F9F3"/>
+  <rect x="417" y="139" width="111" height="6" rx="3" fill="#D5D8CD"/><circle cx="697" cy="155" r="3" fill="#C9CCC1"/>
+  <circle cx="263" cy="238" r="24" fill="#E6EFD9"/><path d="M252 238h22M263 227v22" stroke="#6D8F45" stroke-width="2" stroke-linecap="round"/>
+  <text x="301" y="232" fill="#2B3328" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">PARCELWATCH</text><text x="301" y="253" fill="#92998D" font-family="Arial,sans-serif" font-size="11">A little less waiting, a little more knowing</text>
+  <text x="239" y="314" fill="#8A9283" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">YOUR DELIVERY</text>
+  <rect x="229" y="332" width="487" height="244" rx="13" fill="#E6EBDD"/>
+  <path d="m229 471 92-72 79 42 94-86 106 75 116-62" stroke="#CDD8C3" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m230 471 92-72 79 42 94-86 106 75 115-62" stroke="#F4F7EF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m321 399 79 42 94-86 106 75 115-62" stroke="#85A65A" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 11"/>
+  <circle cx="690" cy="368" r="13" fill="#C7F26A" stroke="#F8F9F3" stroke-width="6"/>
+  <circle cx="323" cy="397" r="8" fill="#8CA968" stroke="#F8F9F3" stroke-width="5"/>
+  <rect x="489" y="350" width="155" height="56" rx="9" fill="#fff"/><text x="505" y="374" fill="#7C8574" font-family="Arial,sans-serif" font-size="10">ON THE MOVE</text><text x="505" y="391" fill="#343C30" font-family="Arial,sans-serif" font-size="11" font-weight="700">Trento, Italy</text>
+  <rect x="229" y="599" width="487" height="91" rx="11" fill="#FFF" stroke="#E8EBE2"/>
+  <rect x="248" y="618" width="51" height="53" rx="8" fill="#EEF2E8"/><path d="M263 633h21v21h-21z" stroke="#6D8D46" stroke-width="2"/><path d="M269 639h9M269 645h9" stroke="#6D8D46" stroke-width="2" stroke-linecap="round"/>
+  <text x="315" y="628" fill="#90988A" font-family="Arial,sans-serif" font-size="9" letter-spacing="1">PACKAGE #PW-2048</text><text x="315" y="650" fill="#30382D" font-family="Arial,sans-serif" font-size="13" font-weight="700">Your parcel is getting closer</text><text x="315" y="670" fill="#969D91" font-family="Arial,sans-serif" font-size="10">Estimated delivery · Today, 16:00–18:00</text>
+  <path d="M266 713h412" stroke="#E7EAE1" stroke-width="3" stroke-linecap="round"/><path d="M266 713h268" stroke="#9BB96B" stroke-width="3" stroke-linecap="round"/><circle cx="266" cy="713" r="5" fill="#9BB96B"/><circle cx="534" cy="713" r="5" fill="#9BB96B"/><circle cx="678" cy="713" r="5" fill="#E7EAE1"/>
+  <text x="248" y="742" fill="#8D9588" font-family="Arial,sans-serif" font-size="9">SHIPPED</text><text x="500" y="742" fill="#8D9588" font-family="Arial,sans-serif" font-size="9">IN TRANSIT</text><text x="649" y="742" fill="#8D9588" font-family="Arial,sans-serif" font-size="9">DELIVERED</text>
+  <circle cx="1176" cy="324" r="43" fill="#C7F26A"/><path d="M1157 324h38M1176 305v38" stroke="#23301E" stroke-width="2" stroke-linecap="round"/>
+</svg>
