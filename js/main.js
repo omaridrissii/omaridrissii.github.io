@@ -5,69 +5,136 @@ const copy = {
     "nav.menu": "Menu", "nav.about": "About", "nav.work": "Work", "nav.journey": "Journey", "nav.contact": "Let’s talk",
     "hero.availability": "Curious by nature. Building in Trento.",
     "hero.kicker": "Computer · Communication · Electronic Engineering",
-    "hero.intro": "I turn curious questions into useful software, playful products and things worth sharing.",
+    "hero.intro": "I build things that work outside a slide deck: full-stack apps, voice agents, robots and an iOS app of my own.",
     "hero.ctaWork": "See my work", "hero.ctaContact": "Contact me",
     "hero.translation": "Greatness from small beginnings", "hero.location": "University of Trento · Italy", "hero.scroll": "Scroll to explore",
     "sections.about": "A little about me", "sections.work": "Selected work", "sections.skills": "What I’m into", "sections.journey": "Along the way", "sections.contact": "Say hello",
     "about.note": "SMALL STEPS. REAL MOMENTUM.",
     "about.title": "I like the moment<br>an idea becomes <em>real.</em>",
-    "about.lead": "I’m Omar — an engineering student, product tinkerer and lifelong learner based in Trento. I enjoy working across software and design, from the first rough sketch to the details that make a product feel right.",
-    "about.body": "At university, in a team project or at a hackathon, I’m happiest when there’s something new to understand and something tangible to make. One small improvement at a time.",
+    "about.lead": "I’m Omar, an engineering student at the University of Trento. I like working across software, hardware and design, from the first rough sketch to the details that make a product feel right.",
+    "about.body": "Lately that has meant a robot arm at Junction in Finland, a voice agent built solo in seven hours, an airport system with my university team and a parcel-tracking app I keep polishing. One small improvement at a time.",
     "about.educationLabel": "CURRENTLY STUDYING", "about.university": "University of Trento", "about.degree": "Computer, Communication and Electronic Engineering",
-    "about.counterProjects": "Projects in focus", "about.counterHackathons": "Hackathons", "about.counterLanguages": "Languages", "about.languagesLabel": "WORDS I SPEAK",
-    "work.note": "THREE DIFFERENT WAYS TO MAKE",
+    "about.counterProjects": "Projects built", "about.counterHackathons": "Hackathons", "about.counterLanguages": "Languages", "about.languagesLabel": "WORDS I SPEAK",
+    "work.note": "SOFTWARE · ROBOTS · VOICE · APPS",
     "work.title": "Things I’ve<br>helped <em>bring to life.</em>",
-    "work.intro": "A team-built university project, an app of my own, and a little puzzle made for a phone screen.",
-    "projects.fly.type": "UNIVERSITY PROJECT · TEAM OF ENGINEERS",
-    "projects.fly.description": "Software engineering and UI design, brought together in a university team project.",
-    "projects.parcel.type": "PERSONAL PROJECT · APP",
-    "projects.parcel.description": "An app of my own, made to make the wait between checkout and doorstep feel simpler.",
-    "projects.hex.type": "MOBILE GAME · SOLO BUILD",
-    "projects.hex.description": "A satisfying color-sort puzzle: hexagons, small moves and a board that clicks into place.",
-    "work.footnote": "Early-stage projects, made with care. More experiments are always underway.",
+    "work.intro": "A full-stack airport system, a robot arm that inspects bricks, a voice agent that never sleeps and an iOS app of my own.",
+    "work.moreLabel": "MORE BUILDS",
     "skills.note": "ALWAYS IN PROGRESS", "skills.title": "A curious<br>kind of <em>builder.</em>",
-    "skills.intro": "I like crossing boundaries: a little logic, a little visual thinking, and the patience to keep iterating.",
-    "skills.one": "Software engineering", "skills.two": "AI & machine learning", "skills.three": "Product & app building",
-    "skills.four": "UI design & prototyping", "skills.five": "Unity & playful systems",
+    "skills.intro": "I like crossing boundaries: a little logic, a little hardware, a little visual thinking, and the patience to keep iterating.",
+    "skills.one": "Software engineering", "skills.two": "AI agents & voice AI", "skills.three": "Robotics & physical AI",
+    "skills.four": "iOS & product building", "skills.five": "Embedded systems & IoT",
     "journey.note": "LEARNING BY MAKING", "journey.title": "Good things<br>happen <em>in motion.</em>",
-    "journey.intro": "A few places where ideas, people and deadlines have met.",
-    "journey.junctionTitle": "Junction", "journey.junctionText": "Hackathon participant · A fast-moving week of turning a team idea into a working product concept.",
-    "journey.peakTitle": "Hack The Peak", "journey.peakText": "Hackathon participant · New challenges, quick collaboration and learning through building.",
-    "journey.current": "CURRENT", "journey.unitnTitle": "University of Trento",
-    "journey.unitnText": "Computer, Communication and Electronic Engineering · Building a foundation across systems, software and electronics.",
-    "journey.studentTag": "STUDENT",
-    "contact.note": "OPEN TO GOOD CONVERSATIONS", "contact.overline": "Have a question, a project, or a good problem?",
+    "journey.intro": "Hackathons, exams and long build nights: a few places where ideas, people and deadlines have met.",
+    "journey.current": "NOW", "journey.unitnTitle": "University of Trento",
+    "journey.unitnText": "Computer, Communication and Electronic Engineering, taught in English. Software, networks, electronics and everything in between.",
+    "journey.studentTag": "STUDENT <span>↗</span>",
+    "contact.note": "OPEN TO GOOD CONVERSATIONS", "contact.overline": "Internships, projects, hackathon teams, or a good problem?",
     "contact.title": "Let’s make", "contact.titleEm": "something matter.", "contact.based": "Based in Trento, Italy",
     "footer.overline": "A REMINDER, AND A BEGINNING", "footer.top": "Back to the beginning",
-    "dialog.role": "MY ROLE", "dialog.focus": "FOCUS",
-    "dialog.note": "Project details and live links can be added here when you’re ready."
+    "dialog.role": "MY ROLE", "dialog.focus": "OUTCOME"
   }
 };
 
 const projectDetails = {
-  "fly-t3": {
-    category: "University team project · FLY T3 (OLLA)",
-    title: "FLY T3 (OLLA)",
-    description: "A university team project combining software engineering with UI design. This card is ready for the final project story, screenshots and a live demo link.",
-    role: "Software engineering and UI design, as part of a university team.",
-    focus: "Turning project requirements into a clear, usable interface and a working software experience.",
-    tags: ["Team project", "Software engineering", "UI design", "University of Trento"]
+  olla: {
+    category: "University team project · Software Engineering · UniTN",
+    title: "OLLA Airport System",
+    image: "assets/olla-landing.jpg", caption: "The public landing page, with flight search, cargo quotes and check-in.",
+    description: "A full-stack airport management web app for the fictional Olla International (OLA), built with my team OLLA for the Software Engineering course. It covers the whole airport: passengers, cargo customers, airlines, ground staff, management and admins.",
+    points: [
+      "Passengers search flights, pick seats on a live seat map, add baggage, pay by card through Stripe, check in online and get a boarding pass.",
+      "Business customers get cargo quotes by weight and volume, book and track shipments.",
+      "Airlines manage their fleet and recurring weekly schedules that turn into bookable flights automatically.",
+      "Airport management assigns gates and ground staff and reads reports on passengers, cargo and delays.",
+      "FastAPI REST backend in layers (routers, services, repository), JWT auth and atomic, per-collection writes that prevent double-booked seats and gates."
+    ],
+    role: "Team member across the whole cycle: use cases, user flows, requirements coverage, UML and the Figma interface, then the documentation of the final deliverable.",
+    focus: "Course grade: 30 cum laude out of 30.",
+    tags: ["FastAPI", "Python", "JavaScript", "JWT", "Stripe", "UML", "Figma", "FigJam"],
+    links: [{ label: "View code on GitHub", href: "https://github.com/lucabottelli/olla-system" }]
+  },
+  junction: {
+    category: "Junction 2026 · Espoo, Finland · Intel Physical AI Challenge",
+    title: "Robot brick inspector",
+    image: "assets/junction-station.jpg", caption: "The station from the top camera: the SO-101 arm, the brick and the good and defect plates.",
+    description: "With team Byte Vinci (Luca, Taufge, Andrea and me) I took on Intel’s Physical AI Challenge at Junction, one of Europe’s biggest hackathons. We built a sorting station where an SO-101 robot arm picks Duplo bricks, shows every side to a camera and decides whether each one is defective.",
+    points: [
+      "Two Intel RealSense D415 depth cameras plus a wrist camera, with locked exposure and white balance for repeatable images.",
+      "Anomaly detection with Anomalib: the arm inspects the whole surface of the brick and stops at the first defect.",
+      "Pick demonstrations recorded by teleoperation to train an ACT policy with LeRobot, exported to OpenVINO for Intel CPU, GPU and NPU.",
+      "A web control console with one page per step: connect, waypoints, crop, record, train, inspect and sort."
+    ],
+    role: "Part of a four-person team building the station over the hackathon weekend.",
+    focus: "A working pick, inspect and sort loop on real hardware, and the people I met along the way.",
+    tags: ["SO-101", "LeRobot", "Anomalib", "OpenVINO", "RealSense", "Python", "Computer vision"],
+    links: [{ label: "View code on GitHub", href: "https://github.com/lucabottelli/junction-2026" }]
+  },
+  casavo: {
+    category: "Hack The Peak 2026 · Museion, Bolzano · Solo",
+    title: "The Front Desk That Never Sleeps",
+    description: "Casavo’s challenge at Hack The Peak: a voice agent that answers homeowners who want to sell, at any hour. I entered alone and had seven hours, from 10:00 to the 17:00 submission.",
+    points: [
+      "A voice agent on ElevenLabs that talks with the homeowner and qualifies the lead.",
+      "Values the property and books a visit with a Casavo agent.",
+      "Hands over a complete dossier to the team through a console and database built on Lovable.",
+      "Integrated with Casavo’s simulated backend through its APIs."
+    ],
+    role: "Everything: conversation design, voice agent, console, integrations and pitch.",
+    focus: "Top 3 overall.",
+    tags: ["ElevenLabs", "Lovable", "Voice AI", "REST APIs", "Solo build"],
+    links: []
   },
   parcelwatch: {
-    category: "Personal project · app",
+    category: "Personal project · iOS app + server",
     title: "ParcelWatch",
-    description: "An app of my own. Add the real feature set, the decisions behind it and a link to the project when you’re ready to share more.",
-    role: "Personal project — product direction and app development.",
-    focus: "Making parcel status feel easier to check and understand.",
-    tags: ["Personal build", "App", "Product thinking"]
+    image: "assets/parcelwatch-icon.png", caption: "The app icon: a parcel dot travelling along the watch ring.", imageSmall: true,
+    description: "Every delivery, in view. An iOS app to follow parcels from any store and carrier in one place: international couriers, national posts, cross-border networks from China and the handoffs between them.",
+    points: [
+      "Paste a bare tracking number, a whole seller message (Vinted, Subito, Amazon, AliExpress…) or a link: the number and carrier are pulled out automatically.",
+      "135 carriers recognised on the device, with confidence and a manual picker.",
+      "A journey map linked to the timeline, built with MapKit and Liquid Glass on iOS 26.",
+      "Gmail import that reads shipping emails on the phone, never on a server.",
+      "A zero-dependency TypeScript server with 17TRACK integration, webhooks, retries and rate limits. Over 150 automated tests across app and server."
+    ],
+    role: "Solo: product, design system, iOS app and backend.",
+    focus: "In active development. The code is private for now.",
+    tags: ["SwiftUI", "MapKit", "Liquid Glass", "TypeScript", "Node", "SQLite", "Accessibility"],
+    links: []
+  },
+  commutesync: {
+    category: "Hackathon · Rovereto · Team VibeCoders",
+    title: "CommuteSync",
+    description: "An AI-powered commute orchestrator built at a hackathon in Rovereto on the Municipality of Rovereto’s open data, so that daily trips around the city line up better.",
+    points: [],
+    role: "Member of team VibeCoders.",
+    focus: "Top 10.",
+    tags: ["AI", "Open data", "Hackathon", "Teamwork"],
+    links: []
+  },
+  morselink: {
+    category: "Embedded Software for the IoT · UniTN · 2026/27",
+    title: "MorseLink",
+    description: "A two-channel Morse code link between two Arduino boards. Type a sentence on the PC and it travels at the same time as laser pulses and as a 2 kHz tone. The receiver decodes both channels on its own and shows the two transcripts side by side, so light and sound can be compared.",
+    points: [
+      "A hardware-independent core library, unit-tested on the PC before it ever touches a board.",
+      "A fixed-point Goertzel detector for the audio tone and an adaptive decoder that follows the sender’s speed.",
+      "Interrupt-driven sampling on an ATmega328P, with a lock-free queue between the ISR and the main loop.",
+      "A trainer mode on the roadmap: key a letter with a button and get it graded."
+    ],
+    role: "Course project: firmware, the shared Morse library and tests.",
+    focus: "In development. The emitter is complete and the receiver decodes both channels.",
+    tags: ["C++", "Arduino", "PlatformIO", "DSP", "Embedded"],
+    links: []
   },
   hexsort: {
-    category: "Mobile game · Unity",
+    category: "Mobile game · Unity 6",
     title: "HexSortPuzzle",
-    description: "A mobile hex color-sort puzzle game built in Unity. The simple premise leaves room for satisfying strategy, quick rounds and a colorful board.",
-    role: "Solo project — game concept and Unity build.",
-    focus: "Hexagon-based color sorting and a clean, touch-friendly mobile puzzle.",
-    tags: ["Unity", "Mobile game", "Puzzle", "Game design"]
+    description: "A hexagon color-sort puzzle for phones: stack, move and merge tiles until the board clicks into place. A side project to learn Unity and game feel.",
+    points: [],
+    role: "Solo: game design and Unity build.",
+    focus: "Prototype in progress.",
+    tags: ["Unity", "C#", "Mobile", "Game design"],
+    links: []
   }
 };
 
@@ -105,35 +172,76 @@ function initNavigation() {
 function initProjectDialog() {
   const dialog = document.querySelector("#project-dialog");
   if (!dialog) return;
-  const fields = {
-    category: dialog.querySelector("#dialog-category"),
-    title: dialog.querySelector("#dialog-title"),
-    description: dialog.querySelector("#dialog-description"),
-    role: dialog.querySelector("#dialog-role"),
-    focus: dialog.querySelector("#dialog-focus"),
-    tags: dialog.querySelector("#dialog-tags")
+  const $ = (id) => dialog.querySelector(id);
+  const make = (tag, text, cls) => { const el = document.createElement(tag); el.textContent = text; if (cls) el.className = cls; return el; };
+  let lastTrigger = null;
+  const open = (key, trigger) => {
+    const d = projectDetails[key];
+    if (!d) return;
+    lastTrigger = trigger;
+    $("#dialog-category").textContent = d.category;
+    $("#dialog-title").textContent = d.title;
+    $("#dialog-description").textContent = d.description;
+    $("#dialog-role").textContent = d.role;
+    $("#dialog-focus").textContent = d.focus;
+    const media = $("#dialog-media");
+    if (d.image) {
+      const img = $("#dialog-image");
+      img.src = d.image; img.alt = d.caption || d.title;
+      $("#dialog-caption").textContent = d.caption || "";
+      media.classList.toggle("is-small", Boolean(d.imageSmall));
+      media.hidden = false;
+    } else media.hidden = true;
+    $("#dialog-points").replaceChildren(...(d.points || []).map((p) => make("li", p)));
+    $("#dialog-points").hidden = !(d.points && d.points.length);
+    $("#dialog-tags").replaceChildren(...d.tags.map((t) => make("span", t)));
+    const links = $("#dialog-links");
+    links.replaceChildren(...(d.links || []).map((l) => {
+      const a = make("a", l.label, "button button--primary");
+      a.href = l.href; a.target = "_blank"; a.rel = "noopener";
+      a.append(make("span", "↗", "button__arrow"));
+      return a;
+    }));
+    links.hidden = !(d.links && d.links.length);
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    document.body.classList.add("dialog-open");
   };
-  document.querySelectorAll("[data-project]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const details = projectDetails[button.dataset.project];
-      if (!details) return;
-      fields.category.textContent = details.category;
-      fields.title.textContent = details.title;
-      fields.description.textContent = details.description;
-      fields.role.textContent = details.role;
-      fields.focus.textContent = details.focus;
-      fields.tags.replaceChildren(...details.tags.map((tag) => {
-        const chip = document.createElement("span");
-        chip.textContent = tag;
-        return chip;
-      }));
-      dialog.showModal();
-      document.body.classList.add("dialog-open");
+  document.querySelectorAll("[data-project]").forEach((el) => {
+    el.addEventListener("click", (e) => { if (e.target.closest("a")) return; open(el.dataset.project, el); });
+    if (el.tagName !== "BUTTON") el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(el.dataset.project, el); }
     });
   });
-  dialog.addEventListener("close", () => document.body.classList.remove("dialog-open"));
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) dialog.close();
+  dialog.addEventListener("close", () => {
+    document.body.classList.remove("dialog-open");
+    if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+  });
+  dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
+}
+
+function initHeader() {
+  const header = document.querySelector(".site-header");
+  if (!header) return;
+  let ticking = false;
+  const update = () => { header.classList.toggle("is-scrolled", window.scrollY > 40); ticking = false; };
+  window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
+}
+
+function initWorkMotion() {
+  if (reducedMotion || !window.gsap || !window.ScrollTrigger) return;
+  gsap.utils.toArray(".project-card__visual--junction img").forEach((img) => {
+    gsap.fromTo(img, { yPercent: -4, scale: 1.08 }, {
+      yPercent: 4, scale: 1.08, ease: "none",
+      scrollTrigger: { trigger: img.closest(".project-card"), start: "top bottom", end: "bottom top", scrub: .6 }
+    });
+  });
+  gsap.utils.toArray(".project-card__visual").forEach((visual) => {
+    gsap.fromTo(visual, { clipPath: "inset(12% 6% 12% 6% round 6px)" }, {
+      clipPath: "inset(0% 0% 0% 0% round 6px)", duration: 1.2, ease: "power3.out",
+      scrollTrigger: { trigger: visual, start: "top 88%", once: true }
+    });
   });
 }
 
@@ -146,6 +254,7 @@ function initCounters() {
   }
   gsap.registerPlugin(ScrollTrigger);
   counters.forEach((element) => {
+    element.textContent = "0";
     const number = { value: 0 };
     gsap.to(number, {
       value: Number(element.dataset.count),
@@ -255,10 +364,10 @@ function initPointerEffects() {
         });
       }
     }, { passive: true });
-    document.querySelectorAll("a, button, .project-card").forEach((element) => {
+    document.querySelectorAll("a, button, .project-card, .more-work__row").forEach((element) => {
       element.addEventListener("pointerenter", () => {
         cursor.classList.add("is-active");
-        label.textContent = element.matches(".project-card") ? "VIEW" : "";
+        label.textContent = element.matches(".project-card, .more-work__row") ? "VIEW" : "";
       });
       element.addEventListener("pointerleave", () => {
         cursor.classList.remove("is-active");
@@ -306,10 +415,12 @@ function init() {
   applyCopy(document.documentElement.dataset.locale || "en");
   initNavigation();
   initProjectDialog();
+  initHeader();
   initCounters();
   initReveals();
   initIntro();
   initHeroMotion();
+  initWorkMotion();
   initPointerEffects();
   document.querySelector("#year").textContent = String(new Date().getFullYear());
 }
