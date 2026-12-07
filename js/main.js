@@ -4,6 +4,8 @@ const REPOS = {
   olla: "https://github.com/omaridrissii/olla-system",
   junction: "https://github.com/omaridrissii/junction-2026"
 };
+const OLLA_SLIDES = "https://www.canva.com/design/DAHNSo-fTDQ/P66Uii1axh_viLBkCXtZQw/view";
+const JUNCTION_VIDEOS = ["fDdRyTmyP8A", "LbArdQnrQYg"];
 
 const copy = {
   en: {
@@ -34,19 +36,19 @@ const copy = {
     "card.parcel": "Paste a tracking number or a seller’s message: the app finds the carrier and follows the parcel on a map.",
     "card.parcelMeta": "My own iOS app · in progress",
     "work.more": "More builds",
-    "more.commute": "AI commute planning on Rovereto’s open data",
+    "more.commute": "Tell it where to go, it plans the trip on a live map",
     "more.morse": "Morse over laser and sound, between two Arduinos",
     "more.hex": "A hexagon color-sort puzzle for phones",
     "journey.kicker": "Journey", "journey.title": "Along<br>the way",
     "t1.date": "Nov 2026 · Espoo", "t1.text": "Intel Physical AI Challenge with team Byte Vinci.", "t.hack": "Hackathon",
     "t2.date": "Sep 2026 · Bolzano", "t2.text": "Solo, seven hours, Casavo’s voice front-desk challenge.",
     "t3.text": "OLLA Airport System, from use cases and UML to a working app.",
-    "t4.text": "Team VibeCoders, AI on the city’s open data.",
+    "t4.text": "Team VibeCoders, AI trip planning on a live city map.",
     "t5.date": "Now · Trento", "t5.title": "University of Trento", "t5.text": "Computer, Communication and Electronic Engineering.", "t5.tag": "Student",
     "contact.kicker": "Contact", "contact.pre": "Let’s start", "contact.title": "Got a hard<br>problem?",
     "contact.text": "Internships, projects, a hackathon team that needs one more person. Write to me and tell me what you’re building.",
     "footer.where": "Trento, Italy", "footer.top": "Back to top ↑",
-    "sheet.role": "My role", "sheet.outcome": "Outcome", "sheet.code": "View code on GitHub"
+    "sheet.role": "My role", "sheet.outcome": "Outcome", "sheet.code": "View code on GitHub", "sheet.slides": "View the presentation", "sheet.yt": "Watch on YouTube", "sheet.demo": "Demo"
   },
   it: {
     skip: "Vai al contenuto",
@@ -76,25 +78,25 @@ const copy = {
     "card.parcel": "Incolli un numero di tracking o il messaggio del venditore: l’app trova il corriere e segue il pacco sulla mappa.",
     "card.parcelMeta": "La mia app iOS · in sviluppo",
     "work.more": "Altri progetti",
-    "more.commute": "Spostamenti pianificati con l’AI sugli open data di Rovereto",
+    "more.commute": "Dici dove vuoi andare, pianifica il viaggio su una mappa live",
     "more.morse": "Morse via laser e suono tra due Arduino",
     "more.hex": "Un puzzle di esagoni colorati per smartphone",
     "journey.kicker": "Percorso", "journey.title": "Strada<br>facendo",
     "t1.date": "Nov 2026 · Espoo", "t1.text": "Intel Physical AI Challenge con il team Byte Vinci.", "t.hack": "Hackathon",
     "t2.date": "Set 2026 · Bolzano", "t2.text": "Da solo, sette ore, la sfida del front desk vocale di Casavo.",
     "t3.text": "OLLA Airport System, dai casi d’uso e UML a un’app funzionante.",
-    "t4.text": "Team VibeCoders, AI sugli open data della città.",
+    "t4.text": "Team VibeCoders, viaggi pianificati con l’AI su una mappa live.",
     "t5.date": "Oggi · Trento", "t5.title": "Università di Trento", "t5.text": "Computer, Communication and Electronic Engineering.", "t5.tag": "Studente",
     "contact.kicker": "Contatti", "contact.pre": "Iniziamo", "contact.title": "Hai un problema<br>difficile?",
     "contact.text": "Tirocini, progetti, un team di hackathon a cui manca una persona. Scrivimi e raccontami cosa stai costruendo.",
     "footer.where": "Trento, Italia", "footer.top": "Torna su ↑",
-    "sheet.role": "Il mio ruolo", "sheet.outcome": "Risultato", "sheet.code": "Vedi il codice su GitHub"
+    "sheet.role": "Il mio ruolo", "sheet.outcome": "Risultato", "sheet.code": "Vedi il codice su GitHub", "sheet.slides": "Guarda la presentazione", "sheet.yt": "Guarda su YouTube", "sheet.demo": "Demo"
   }
 };
 
 const projects = {
   olla: {
-    image: "assets/olla-dashboard.jpg", repo: REPOS.olla,
+    image: "assets/olla-dashboard.jpg", links: [["sheet.code", REPOS.olla], ["sheet.slides", OLLA_SLIDES]],
     tags: ["FastAPI", "Python", "JavaScript", "JWT", "Stripe", "UML", "Figma"],
     en: {
       cat: "University team project · Software Engineering · UniTN", title: "OLLA Airport System",
@@ -124,7 +126,7 @@ const projects = {
     }
   },
   junction: {
-    image: "assets/junction-station.jpg", repo: REPOS.junction,
+    youtube: JUNCTION_VIDEOS, links: [["sheet.code", REPOS.junction], ["sheet.yt", "https://www.youtube.com/watch?v=fDdRyTmyP8A"]],
     tags: ["SO-101", "LeRobot", "Anomalib", "OpenVINO", "RealSense", "Python"],
     en: {
       cat: "Junction 2026 · Espoo, Finland · Intel Physical AI Challenge", title: "Robot inspector",
@@ -210,10 +212,28 @@ const projects = {
     }
   },
   commutesync: {
-    image: "assets/wall/commute.jpg",
-    tags: ["AI", "Open data", "Hackathon"],
-    en: { cat: "Hackathon · Rovereto · Team VibeCoders", title: "CommuteSync", desc: "An AI-powered commute orchestrator built at a hackathon in Rovereto on the Municipality of Rovereto’s open data, so that daily trips around the city line up better.", points: [], role: "Member of team VibeCoders.", outcome: "Top 10." },
-    it: { cat: "Hackathon · Rovereto · Team VibeCoders", title: "CommuteSync", desc: "Un orchestratore di spostamenti basato sull’AI, costruito a un hackathon a Rovereto sugli open data del Comune, per far combaciare meglio gli spostamenti quotidiani in città.", points: [], role: "Membro del team VibeCoders.", outcome: "Top 10." }
+    video: "assets/video/commutesync.mp4", poster: "assets/commutesync-poster.jpg", extra: "assets/commutesync-route.jpg",
+    tags: ["AI", "Maps", "Open data", "Hackathon"],
+    en: {
+      cat: "Hackathon · Rovereto · Team VibeCoders", title: "CommuteSync",
+      desc: "Tell it where you want to go in plain words, like “get to the Castello del Buonconsiglio”, and CommuteSync plans the trip on a live map of the city: taxis, parking, bus stops and walking paths, built on public open data.",
+      points: [
+        "A dark live map with vehicles, parking areas and stops, plus a prompt bar for natural-language requests.",
+        "For each destination it compares taxi, car plus parking, urban bus and walking, with door-to-door time and cost.",
+        "Each option breaks down into legs, for example drive to a car park, then walk the last stretch."
+      ],
+      role: "Member of team VibeCoders.", outcome: "Top 10."
+    },
+    it: {
+      cat: "Hackathon · Rovereto · Team VibeCoders", title: "CommuteSync",
+      desc: "Scrivi dove vuoi andare a parole, tipo “raggiungere il Castello del Buonconsiglio”, e CommuteSync pianifica il viaggio su una mappa live della città: taxi, parcheggi, fermate del bus e percorsi a piedi, costruita su open data pubblici.",
+      points: [
+        "Una mappa live scura con veicoli, aree di parcheggio e fermate, più una barra per le richieste in linguaggio naturale.",
+        "Per ogni destinazione confronta taxi, auto più parcheggio, bus urbano e a piedi, con tempo porta a porta e costo.",
+        "Ogni opzione è divisa in tratte, per esempio in auto fino al parcheggio e poi l’ultimo pezzo a piedi."
+      ],
+      role: "Membro del team VibeCoders.", outcome: "Top 10."
+    }
   },
   morselink: {
     image: "assets/wall/morse.jpg",
@@ -446,15 +466,40 @@ function initSheet() {
     $("#sheet-points").replaceChildren(...t.points.map((x) => el("li", x)));
     $("#sheet-tags").replaceChildren(...p.tags.map((x) => el("span", x)));
     const media = $("#sheet-media");
-    if (p.image) { $("#sheet-img").src = p.image; $("#sheet-img").alt = t.title; media.hidden = false; } else media.hidden = true;
-    const links = $("#sheet-links");
-    links.replaceChildren();
-    if (p.repo) {
-      const a = el("a", copy[lang]["sheet.code"], "pill pill--light");
-      a.href = p.repo; a.target = "_blank"; a.rel = "noopener";
-      a.append(el("span", "↗", "pill__arrow"));
-      links.append(a);
+    media.replaceChildren();
+    media.className = "sheet__media";
+    if (p.youtube) {
+      media.classList.add("sheet__media--videos");
+      p.youtube.forEach((id) => {
+        const f = document.createElement("iframe");
+        f.src = `https://www.youtube-nocookie.com/embed/${id}?rel=0&modestbranding=1`;
+        f.title = `${t.title} — ${copy[lang]["sheet.demo"]}`;
+        f.allow = "accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen";
+        f.loading = "lazy"; f.allowFullscreen = true;
+        media.append(f);
+      });
+    } else if (p.video) {
+      const v = document.createElement("video");
+      Object.assign(v, { src: p.video, poster: p.poster || "", muted: true, loop: true, playsInline: true, autoplay: !reduced, controls: reduced });
+      v.setAttribute("aria-label", t.title);
+      media.append(v);
+      if (!reduced) v.play().catch(() => { v.controls = true; });
+    } else if (p.image) {
+      const img = document.createElement("img");
+      img.src = p.image; img.alt = t.title;
+      media.append(img);
     }
+    media.hidden = !media.children.length;
+    const extra = $("#sheet-extra");
+    extra.hidden = !p.extra;
+    if (p.extra) { extra.querySelector("img").src = p.extra; extra.querySelector("img").alt = t.title; }
+    const links = $("#sheet-links");
+    links.replaceChildren(...(p.links || []).map(([key, href], i) => {
+      const a = el("a", copy[lang][key], i ? "pill pill--dark" : "pill pill--light");
+      a.href = href; a.target = "_blank"; a.rel = "noopener";
+      a.append(el("span", "↗", "pill__arrow"));
+      return a;
+    }));
     sheet.showModal();
     sheet.scrollTop = 0;
     lenis && lenis.stop();
@@ -462,7 +507,7 @@ function initSheet() {
   document.querySelectorAll("[data-project]").forEach((b) => b.addEventListener("click", () => open(b.dataset.project, b)));
   $(".sheet__close").addEventListener("click", () => sheet.close());
   sheet.addEventListener("click", (e) => { if (e.target === sheet) sheet.close(); });
-  sheet.addEventListener("close", () => { lenis && lenis.start(); trigger && trigger.focus({ preventScroll: true }); });
+  sheet.addEventListener("close", () => { $("#sheet-media").replaceChildren(); lenis && lenis.start(); trigger && trigger.focus({ preventScroll: true }); });
 }
 
 /* ---------- Magnetic buttons ---------- */

@@ -159,7 +159,7 @@
             </span>
           </button>
           <button class="card" type="button" data-project="junction">
-            <span class="card__media"><img src="assets/junction-station.jpg" alt="Robot arm station at Junction 2026" loading="lazy" width="1600" height="900"></span>
+            <span class="card__media"><span class="card__badge"><i></i>Video</span><img src="assets/junction-station.jpg" alt="Robot arm station at Junction 2026" loading="lazy" width="1600" height="900"></span>
             <span class="card__body">
               <span class="card__top"><b>Robot inspector</b><i>/junction</i></span>
               <span class="card__desc" data-i18n="card.junction">An SO-101 arm picks Duplo bricks, shows every side to a camera and sorts the defective ones.</span>
@@ -186,7 +186,7 @@
 
         <div class="more">
           <span class="more__label" data-i18n="work.more">More builds</span>
-          <button class="more__row" type="button" data-project="commutesync"><b>CommuteSync</b><span data-i18n="more.commute">AI commute planning on Rovereto’s open data</span><em>Top 10</em><i aria-hidden="true">↗</i></button>
+          <button class="more__row" type="button" data-project="commutesync"><b>CommuteSync</b><span data-i18n="more.commute">Tell it where to go, it plans the trip on a live map</span><em>Top 10</em><i aria-hidden="true">↗</i></button>
           <button class="more__row" type="button" data-project="morselink"><b>MorseLink</b><span data-i18n="more.morse">Morse over laser and sound, between two Arduinos</span><em>Embedded</em><i aria-hidden="true">↗</i></button>
           <button class="more__row" type="button" data-project="hexsort"><b>HexSortPuzzle</b><span data-i18n="more.hex">A hexagon color-sort puzzle for phones</span><em>Unity</em><i aria-hidden="true">↗</i></button>
         </div>
@@ -211,7 +211,7 @@
           <li><span class="t__date" data-i18n="t1.date">Nov 2026 · Espoo</span><b>Junction 2026</b><span class="t__text" data-i18n="t1.text">Intel Physical AI Challenge with team Byte Vinci.</span><em data-i18n="t.hack">Hackathon</em></li>
           <li><span class="t__date" data-i18n="t2.date">Sep 2026 · Bolzano</span><b>Hack The Peak</b><span class="t__text" data-i18n="t2.text">Solo, seven hours, Casavo’s voice front-desk challenge.</span><em>Top 3</em></li>
           <li><span class="t__date">2026 · UniTN</span><b>Software Engineering</b><span class="t__text" data-i18n="t3.text">OLLA Airport System, from use cases and UML to a working app.</span><em>30L/30</em></li>
-          <li><span class="t__date">Rovereto</span><b>CommuteSync</b><span class="t__text" data-i18n="t4.text">Team VibeCoders, AI on the city’s open data.</span><em>Top 10</em></li>
+          <li><span class="t__date">Rovereto</span><b>CommuteSync</b><span class="t__text" data-i18n="t4.text">Team VibeCoders, AI trip planning on a live city map.</span><em>Top 10</em></li>
           <li><span class="t__date" data-i18n="t5.date">Now · Trento</span><b data-i18n="t5.title">University of Trento</b><span class="t__text" data-i18n="t5.text">Computer, Communication and Electronic Engineering.</span><em data-i18n="t5.tag">Student</em></li>
         </ol>
       </section>
@@ -241,11 +241,12 @@
 
     <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
       <button class="sheet__close" type="button" aria-label="Close">×</button>
-      <figure class="sheet__media" id="sheet-media"><img id="sheet-img" alt=""></figure>
+      <div class="sheet__media" id="sheet-media"></div>
       <div class="sheet__body">
         <p class="sheet__cat" id="sheet-cat"></p>
         <h2 id="sheet-title"></h2>
         <p class="sheet__desc" id="sheet-desc"></p>
+        <figure class="sheet__extra" id="sheet-extra" hidden><img alt="" loading="lazy"></figure>
         <ul class="sheet__points" id="sheet-points"></ul>
         <div class="sheet__meta">
           <div><span data-i18n="sheet.role">My role</span><p id="sheet-role"></p></div>
