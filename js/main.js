@@ -4,7 +4,7 @@ const REPOS = {
   olla: "https://github.com/omaridrissii/olla-system",
   junction: "https://github.com/omaridrissii/junction-2026"
 };
-const OLLA_SLIDES = "https://www.canva.com/design/DAHNSo-fTDQ/P66Uii1axh_viLBkCXtZQw/view";
+const OLLA_SLIDES = "https://canva.link/e525vumo4h5l0fu";
 const JUNCTION_VIDEOS = ["fDdRyTmyP8A", "LbArdQnrQYg"];
 
 const copy = {
