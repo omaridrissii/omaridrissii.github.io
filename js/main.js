@@ -1,428 +1,492 @@
-/* Content is grouped here so a second locale can be added without rebuilding the layout. */
+/* Omar Idrissi — portfolio. Copy lives in `copy` and `projects` (EN + IT). */
+
+const REPOS = {
+  olla: "https://github.com/lucabottelli/olla-system",
+  junction: "https://github.com/lucabottelli/junction-2026"
+};
+
 const copy = {
   en: {
     skip: "Skip to content",
-    "nav.menu": "Menu", "nav.about": "About", "nav.work": "Work", "nav.journey": "Journey", "nav.contact": "Let’s talk",
-    "hero.availability": "Curious by nature. Building in Trento.",
-    "hero.kicker": "Computer · Communication · Electronic Engineering",
-    "hero.intro": "I build things that work outside a slide deck: full-stack apps, voice agents, robots and an iOS app of my own.",
-    "hero.ctaWork": "See my work", "hero.ctaContact": "Contact me",
-    "hero.translation": "Greatness from small beginnings", "hero.location": "University of Trento · Italy", "hero.scroll": "Scroll to explore",
-    "sections.about": "A little about me", "sections.work": "Selected work", "sections.skills": "What I’m into", "sections.journey": "Along the way", "sections.contact": "Say hello",
-    "about.note": "SMALL STEPS. REAL MOMENTUM.",
-    "about.title": "I like the moment<br>an idea becomes <em>real.</em>",
-    "about.lead": "I’m Omar, an engineering student at the University of Trento. I like working across software, hardware and design, from the first rough sketch to the details that make a product feel right.",
-    "about.body": "Lately that has meant a robot arm at Junction in Finland, a voice agent built solo in seven hours, an airport system with my university team and a parcel-tracking app I keep polishing. One small improvement at a time.",
-    "about.educationLabel": "CURRENTLY STUDYING", "about.university": "University of Trento", "about.degree": "Computer, Communication and Electronic Engineering",
-    "about.counterProjects": "Projects built", "about.counterHackathons": "Hackathons", "about.counterLanguages": "Languages", "about.languagesLabel": "WORDS I SPEAK",
-    "work.note": "SOFTWARE · ROBOTS · VOICE · APPS",
-    "work.title": "Things I’ve<br>helped <em>bring to life.</em>",
-    "work.intro": "A full-stack airport system, a robot arm that inspects bricks, a voice agent that never sleeps and an iOS app of my own.",
-    "work.moreLabel": "MORE BUILDS",
-    "skills.note": "ALWAYS IN PROGRESS", "skills.title": "A curious<br>kind of <em>builder.</em>",
-    "skills.intro": "I like crossing boundaries: a little logic, a little hardware, a little visual thinking, and the patience to keep iterating.",
-    "skills.one": "Software engineering", "skills.two": "AI agents & voice AI", "skills.three": "Robotics & physical AI",
-    "skills.four": "iOS & product building", "skills.five": "Embedded systems & IoT",
-    "journey.note": "LEARNING BY MAKING", "journey.title": "Good things<br>happen <em>in motion.</em>",
-    "journey.intro": "Hackathons, exams and long build nights: a few places where ideas, people and deadlines have met.",
-    "journey.current": "NOW", "journey.unitnTitle": "University of Trento",
-    "journey.unitnText": "Computer, Communication and Electronic Engineering, taught in English. Software, networks, electronics and everything in between.",
-    "journey.studentTag": "STUDENT <span>↗</span>",
-    "contact.note": "OPEN TO GOOD CONVERSATIONS", "contact.overline": "Internships, projects, hackathon teams, or a good problem?",
-    "contact.title": "Let’s make", "contact.titleEm": "something matter.", "contact.based": "Based in Trento, Italy",
-    "footer.overline": "A REMINDER, AND A BEGINNING", "footer.top": "Back to the beginning",
-    "dialog.role": "MY ROLE", "dialog.focus": "OUTCOME"
+    "nav.work": "Work", "nav.journey": "Journey", "nav.about": "About", "nav.contact": "Contact",
+    "hero.sub": "Greatness from small beginnings. I’m Omar, an engineering student in Trento building full-stack apps, voice agents and robots that work outside the slide deck.",
+    "hero.email": "Email me", "hero.work": "See my work",
+    "chip.1": "Full-stack apps", "chip.1s": "FastAPI · JS", "chip.2": "Voice agents", "chip.2s": "ElevenLabs",
+    "chip.3": "Robotics", "chip.3s": "SO-101 · OpenVINO", "chip.4": "iOS apps", "chip.4s": "SwiftUI",
+    "chip.5": "Embedded", "chip.5s": "Arduino · C++",
+    "hero.cardA": "Top 3 at Hack The Peak.", "hero.cardAs": "A voice agent for Casavo, built solo in seven hours.",
+    "hero.cardB": "30 cum laude in Software Engineering.", "hero.cardBs": "OLLA, a full airport system built with my team.",
+    "hero.built": "Where I’ve built", "hero.motto": "Small steps today,<br>bigger things tomorrow.",
+    "about.kicker": "Who I am", "about.title": "Small steps,<br>real things.",
+    "about.lead": "I learn by building: a robot arm in Finland, a voice agent in seven hours, an airport system with my team and an iOS app I keep polishing.",
+    "about.p1": "I’m Omar Idrissi, a Computer, Communication and Electronic Engineering student at the University of Trento, taught in English. I like the part of a project where an idea stops being a slide and starts working: software, hardware or both.",
+    "about.p2": "I’d rather start early and improve along the way than wait for the perfect plan. Hackathons are where I test that: different teams, tight deadlines, real hardware and real users on the other end of the line.",
+    "about.strong": "Fewer slides, more things that work.",
+    "about.f1": "Projects built", "about.f2": "Hackathons", "about.f3": "Languages",
+    "work.kicker": "Work", "work.title": "What I build",
+    "work.intro": "Four projects I’m proud of, from a university team to a hackathon floor to my own phone.",
+    "card.olla": "Flights, check-in, cargo, gates, staff and Stripe payments for a fictional airport. Six role-based dashboards.",
+    "card.ollaMeta": "Team · 30L/30", "card.open": "Open",
+    "card.junction": "An SO-101 arm picks Duplo bricks, shows every side to a camera and sorts the defective ones.",
+    "card.junctionMeta": "Junction 2026 · Intel challenge",
+    "card.casavo": "A voice agent that qualifies homeowners, values the property and books a visit with an agent.",
+    "card.casavoMeta": "Hack The Peak · Top 3",
+    "card.parcel": "Paste a tracking number or a seller’s message: the app finds the carrier and follows the parcel on a map.",
+    "card.parcelMeta": "My own iOS app · in progress",
+    "work.more": "More builds",
+    "more.commute": "AI commute planning on Rovereto’s open data",
+    "more.morse": "Morse over laser and sound, between two Arduinos",
+    "more.hex": "A hexagon color-sort puzzle for phones",
+    "journey.kicker": "Journey", "journey.title": "Along<br>the way",
+    "t1.date": "Nov 2026 · Espoo", "t1.text": "Intel Physical AI Challenge with team Byte Vinci.", "t.hack": "Hackathon",
+    "t2.date": "Sep 2026 · Bolzano", "t2.text": "Solo, seven hours, Casavo’s voice front-desk challenge.",
+    "t3.text": "OLLA Airport System, from use cases and UML to a working app.",
+    "t4.text": "Team VibeCoders, AI on the city’s open data.",
+    "t5.date": "Now · Trento", "t5.title": "University of Trento", "t5.text": "Computer, Communication and Electronic Engineering.", "t5.tag": "Student",
+    "contact.kicker": "Contact", "contact.pre": "Let’s start", "contact.title": "Got a hard<br>problem?",
+    "contact.text": "Internships, projects, a hackathon team that needs one more person. Write to me and tell me what you’re building.",
+    "footer.where": "Trento, Italy", "footer.top": "Back to top ↑",
+    "sheet.role": "My role", "sheet.outcome": "Outcome", "sheet.code": "View code on GitHub"
+  },
+  it: {
+    skip: "Vai al contenuto",
+    "nav.work": "Lavori", "nav.journey": "Percorso", "nav.about": "Chi sono", "nav.contact": "Contatti",
+    "hero.sub": "Le grandi cose nascono da quelle piccole. Sono Omar, studente di ingegneria a Trento: costruisco app full-stack, agenti vocali e robot che funzionano davvero, non solo nelle slide.",
+    "hero.email": "Scrivimi", "hero.work": "Guarda i lavori",
+    "chip.1": "App full-stack", "chip.1s": "FastAPI · JS", "chip.2": "Agenti vocali", "chip.2s": "ElevenLabs",
+    "chip.3": "Robotica", "chip.3s": "SO-101 · OpenVINO", "chip.4": "App iOS", "chip.4s": "SwiftUI",
+    "chip.5": "Embedded", "chip.5s": "Arduino · C++",
+    "hero.cardA": "Top 3 a Hack The Peak.", "hero.cardAs": "Un agente vocale per Casavo, fatto da solo in sette ore.",
+    "hero.cardB": "30 e lode in Software Engineering.", "hero.cardBs": "OLLA, un sistema aeroportuale completo fatto col mio team.",
+    "hero.built": "Dove ho costruito", "hero.motto": "Piccoli passi oggi,<br>cose più grandi domani.",
+    "about.kicker": "Chi sono", "about.title": "Piccoli passi,<br>cose vere.",
+    "about.lead": "Imparo costruendo: un braccio robotico in Finlandia, un agente vocale in sette ore, un sistema aeroportuale col mio team e un’app iOS che continuo a rifinire.",
+    "about.p1": "Sono Omar Idrissi, studente di Computer, Communication and Electronic Engineering all’Università di Trento, in inglese. Mi piace il momento in cui un’idea smette di essere una slide e inizia a funzionare: software, hardware o tutti e due.",
+    "about.p2": "Preferisco partire subito e migliorare strada facendo, invece di aspettare il piano perfetto. Gli hackathon sono il mio banco di prova: team diversi, scadenze strette, hardware vero e persone vere dall’altra parte.",
+    "about.strong": "Meno slide, più cose che funzionano.",
+    "about.f1": "Progetti", "about.f2": "Hackathon", "about.f3": "Lingue",
+    "work.kicker": "Lavori", "work.title": "Cosa costruisco",
+    "work.intro": "Quattro progetti di cui vado fiero: dal team universitario al tavolo di un hackathon, fino al mio telefono.",
+    "card.olla": "Voli, check-in, cargo, gate, personale e pagamenti Stripe per un aeroporto immaginario. Sei dashboard, una per ruolo.",
+    "card.ollaMeta": "Team · 30L/30", "card.open": "Apri",
+    "card.junction": "Un braccio SO-101 prende dei mattoncini Duplo, ne mostra ogni lato a una telecamera e scarta quelli difettosi.",
+    "card.junctionMeta": "Junction 2026 · sfida Intel",
+    "card.casavo": "Un agente vocale che qualifica chi vuole vendere casa, stima l’immobile e prenota la visita con un agente.",
+    "card.casavoMeta": "Hack The Peak · Top 3",
+    "card.parcel": "Incolli un numero di tracking o il messaggio del venditore: l’app trova il corriere e segue il pacco sulla mappa.",
+    "card.parcelMeta": "La mia app iOS · in sviluppo",
+    "work.more": "Altri progetti",
+    "more.commute": "Spostamenti pianificati con l’AI sugli open data di Rovereto",
+    "more.morse": "Morse via laser e suono tra due Arduino",
+    "more.hex": "Un puzzle di esagoni colorati per smartphone",
+    "journey.kicker": "Percorso", "journey.title": "Strada<br>facendo",
+    "t1.date": "Nov 2026 · Espoo", "t1.text": "Intel Physical AI Challenge con il team Byte Vinci.", "t.hack": "Hackathon",
+    "t2.date": "Set 2026 · Bolzano", "t2.text": "Da solo, sette ore, la sfida del front desk vocale di Casavo.",
+    "t3.text": "OLLA Airport System, dai casi d’uso e UML a un’app funzionante.",
+    "t4.text": "Team VibeCoders, AI sugli open data della città.",
+    "t5.date": "Oggi · Trento", "t5.title": "Università di Trento", "t5.text": "Computer, Communication and Electronic Engineering.", "t5.tag": "Studente",
+    "contact.kicker": "Contatti", "contact.pre": "Iniziamo", "contact.title": "Hai un problema<br>difficile?",
+    "contact.text": "Tirocini, progetti, un team di hackathon a cui manca una persona. Scrivimi e raccontami cosa stai costruendo.",
+    "footer.where": "Trento, Italia", "footer.top": "Torna su ↑",
+    "sheet.role": "Il mio ruolo", "sheet.outcome": "Risultato", "sheet.code": "Vedi il codice su GitHub"
   }
 };
 
-const projectDetails = {
+const projects = {
   olla: {
-    category: "University team project · Software Engineering · UniTN",
-    title: "OLLA Airport System",
-    image: "assets/olla-landing.jpg", caption: "The public landing page, with flight search, cargo quotes and check-in.",
-    description: "A full-stack airport management web app for the fictional Olla International (OLA), built with my team OLLA for the Software Engineering course. It covers the whole airport: passengers, cargo customers, airlines, ground staff, management and admins.",
-    points: [
-      "Passengers search flights, pick seats on a live seat map, add baggage, pay by card through Stripe, check in online and get a boarding pass.",
-      "Business customers get cargo quotes by weight and volume, book and track shipments.",
-      "Airlines manage their fleet and recurring weekly schedules that turn into bookable flights automatically.",
-      "Airport management assigns gates and ground staff and reads reports on passengers, cargo and delays.",
-      "FastAPI REST backend in layers (routers, services, repository), JWT auth and atomic, per-collection writes that prevent double-booked seats and gates."
-    ],
-    role: "Team member across the whole cycle: use cases, user flows, requirements coverage, UML and the Figma interface, then the documentation of the final deliverable.",
-    focus: "Course grade: 30 cum laude out of 30.",
-    tags: ["FastAPI", "Python", "JavaScript", "JWT", "Stripe", "UML", "Figma", "FigJam"],
-    links: [{ label: "View code on GitHub", href: "https://github.com/lucabottelli/olla-system" }]
+    image: "assets/olla-dashboard.jpg", repo: REPOS.olla,
+    tags: ["FastAPI", "Python", "JavaScript", "JWT", "Stripe", "UML", "Figma"],
+    en: {
+      cat: "University team project · Software Engineering · UniTN", title: "OLLA Airport System",
+      desc: "A full-stack airport management web app for the fictional Olla International, built with my team OLLA for the Software Engineering course. It covers the whole airport: passengers, cargo customers, airlines, ground staff, management and admins.",
+      points: [
+        "Passengers search flights, pick seats on a live seat map, add baggage, pay by card through Stripe, check in online and get a boarding pass.",
+        "Business customers get cargo quotes by weight and volume, then book and track shipments.",
+        "Airlines manage their fleet and weekly schedules that turn into bookable flights automatically.",
+        "Management assigns gates and ground staff and reads reports on passengers, cargo and delays.",
+        "FastAPI backend in layers, JWT auth and atomic writes that prevent double-booked seats and gates."
+      ],
+      role: "Team member across the whole cycle: use cases, user flows, requirements, UML and the Figma interface, then the final documentation.",
+      outcome: "Course grade: 30 cum laude."
+    },
+    it: {
+      cat: "Progetto di gruppo · Software Engineering · UniTN", title: "OLLA Airport System",
+      desc: "Una web app full-stack per gestire l’aeroporto immaginario Olla International, fatta con il mio team OLLA per il corso di Software Engineering. Copre tutto l’aeroporto: passeggeri, clienti cargo, compagnie aeree, personale di terra, direzione e amministratori.",
+      points: [
+        "I passeggeri cercano voli, scelgono il posto sulla mappa dei sedili, aggiungono bagagli, pagano con carta tramite Stripe, fanno il check-in online e ricevono la carta d’imbarco.",
+        "I clienti business ottengono preventivi cargo per peso e volume, poi prenotano e tracciano le spedizioni.",
+        "Le compagnie gestiscono la flotta e gli orari settimanali, che diventano voli prenotabili in automatico.",
+        "La direzione assegna gate e personale di terra e consulta report su passeggeri, cargo e ritardi.",
+        "Backend FastAPI a livelli, autenticazione JWT e scritture atomiche che evitano posti e gate prenotati due volte."
+      ],
+      role: "Membro del team su tutto il ciclo: casi d’uso, user flow, requisiti, UML e interfaccia in Figma, poi la documentazione finale.",
+      outcome: "Voto del corso: 30 e lode."
+    }
   },
   junction: {
-    category: "Junction 2026 · Espoo, Finland · Intel Physical AI Challenge",
-    title: "Robot brick inspector",
-    image: "assets/junction-station.jpg", caption: "The station from the top camera: the SO-101 arm, the brick and the good and defect plates.",
-    description: "With team Byte Vinci (Luca, Taufge, Andrea and me) I took on Intel’s Physical AI Challenge at Junction, one of Europe’s biggest hackathons. We built a sorting station where an SO-101 robot arm picks Duplo bricks, shows every side to a camera and decides whether each one is defective.",
-    points: [
-      "Two Intel RealSense D415 depth cameras plus a wrist camera, with locked exposure and white balance for repeatable images.",
-      "Anomaly detection with Anomalib: the arm inspects the whole surface of the brick and stops at the first defect.",
-      "Pick demonstrations recorded by teleoperation to train an ACT policy with LeRobot, exported to OpenVINO for Intel CPU, GPU and NPU.",
-      "A web control console with one page per step: connect, waypoints, crop, record, train, inspect and sort."
-    ],
-    role: "Part of a four-person team building the station over the hackathon weekend.",
-    focus: "A working pick, inspect and sort loop on real hardware, and the people I met along the way.",
-    tags: ["SO-101", "LeRobot", "Anomalib", "OpenVINO", "RealSense", "Python", "Computer vision"],
-    links: [{ label: "View code on GitHub", href: "https://github.com/lucabottelli/junction-2026" }]
+    image: "assets/junction-station.jpg", repo: REPOS.junction,
+    tags: ["SO-101", "LeRobot", "Anomalib", "OpenVINO", "RealSense", "Python"],
+    en: {
+      cat: "Junction 2026 · Espoo, Finland · Intel Physical AI Challenge", title: "Robot inspector",
+      desc: "With team Byte Vinci (Luca, Taufge, Andrea and me) I took on Intel’s Physical AI Challenge at Junction. We built a station where an SO-101 robot arm picks Duplo bricks, shows every side to a camera and decides whether each one is defective.",
+      points: [
+        "Two Intel RealSense D415 depth cameras plus a wrist camera, with locked exposure and white balance.",
+        "Anomaly detection with Anomalib: the arm inspects the whole surface and stops at the first defect.",
+        "Pick demonstrations recorded by teleoperation to train an ACT policy, exported to OpenVINO for Intel CPU, GPU and NPU.",
+        "A web console with one page per step: connect, waypoints, crop, record, train, inspect and sort."
+      ],
+      role: "Part of a four-person team building the station over the hackathon weekend.",
+      outcome: "A working pick, inspect and sort loop on real hardware."
+    },
+    it: {
+      cat: "Junction 2026 · Espoo, Finlandia · Intel Physical AI Challenge", title: "Ispettore robotico",
+      desc: "Con il team Byte Vinci (Luca, Taufge, Andrea e io) ho affrontato la Physical AI Challenge di Intel a Junction. Abbiamo costruito una postazione in cui un braccio robotico SO-101 prende dei mattoncini Duplo, ne mostra ogni lato a una telecamera e decide se sono difettosi.",
+      points: [
+        "Due telecamere di profondità Intel RealSense D415 e una telecamera sul polso, con esposizione e bilanciamento del bianco bloccati.",
+        "Anomaly detection con Anomalib: il braccio ispeziona tutta la superficie e si ferma al primo difetto.",
+        "Dimostrazioni di presa registrate in teleoperazione per addestrare una policy ACT, esportata in OpenVINO per CPU, GPU e NPU Intel.",
+        "Una console web con una pagina per ogni passo: connessione, waypoint, crop, registrazione, training, ispezione e smistamento."
+      ],
+      role: "Parte di un team di quattro persone che ha costruito la postazione nel weekend dell’hackathon.",
+      outcome: "Un ciclo completo di presa, ispezione e smistamento su hardware vero."
+    }
   },
   casavo: {
-    category: "Hack The Peak 2026 · Museion, Bolzano · Solo",
-    title: "The Front Desk That Never Sleeps",
-    description: "Casavo’s challenge at Hack The Peak: a voice agent that answers homeowners who want to sell, at any hour. I entered alone and had seven hours, from 10:00 to the 17:00 submission.",
-    points: [
-      "A voice agent on ElevenLabs that talks with the homeowner and qualifies the lead.",
-      "Values the property and books a visit with a Casavo agent.",
-      "Hands over a complete dossier to the team through a console and database built on Lovable.",
-      "Integrated with Casavo’s simulated backend through its APIs."
-    ],
-    role: "Everything: conversation design, voice agent, console, integrations and pitch.",
-    focus: "Top 3 overall.",
-    tags: ["ElevenLabs", "Lovable", "Voice AI", "REST APIs", "Solo build"],
-    links: []
+    image: "assets/wall/voice.jpg",
+    tags: ["ElevenLabs", "Lovable", "Voice AI", "REST APIs"],
+    en: {
+      cat: "Hack The Peak 2026 · Museion, Bolzano · Solo", title: "The front desk that never sleeps",
+      desc: "Casavo’s challenge at Hack The Peak: a voice agent that answers homeowners who want to sell, at any hour. I entered alone and had seven hours, from 10:00 to the 17:00 submission.",
+      points: [
+        "A voice agent on ElevenLabs that talks with the homeowner and qualifies the lead.",
+        "It values the property and books a visit with a Casavo agent.",
+        "It hands a complete dossier to the team through a console and database built on Lovable.",
+        "Integrated with Casavo’s simulated backend through its APIs."
+      ],
+      role: "Everything: conversation design, voice agent, console, integrations and pitch.",
+      outcome: "Top 3 overall."
+    },
+    it: {
+      cat: "Hack The Peak 2026 · Museion, Bolzano · Da solo", title: "Il front desk che non dorme mai",
+      desc: "La sfida di Casavo a Hack The Peak: un agente vocale che risponde a qualsiasi ora a chi vuole vendere casa. Ho partecipato da solo, con sette ore a disposizione, dalle 10:00 alla consegna delle 17:00.",
+      points: [
+        "Un agente vocale su ElevenLabs che parla con il proprietario e qualifica il contatto.",
+        "Stima il valore dell’immobile e prenota una visita con un agente Casavo.",
+        "Consegna al team un dossier completo tramite una console e un database fatti con Lovable.",
+        "Integrato con il backend simulato di Casavo tramite le sue API."
+      ],
+      role: "Tutto: design della conversazione, agente vocale, console, integrazioni e pitch.",
+      outcome: "Top 3 assoluto."
+    }
   },
   parcelwatch: {
-    category: "Personal project · iOS app + server",
-    title: "ParcelWatch",
-    image: "assets/parcelwatch-icon.png", caption: "The app icon: a parcel dot travelling along the watch ring.", imageSmall: true,
-    description: "Every delivery, in view. An iOS app to follow parcels from any store and carrier in one place: international couriers, national posts, cross-border networks from China and the handoffs between them.",
-    points: [
-      "Paste a bare tracking number, a whole seller message (Vinted, Subito, Amazon, AliExpress…) or a link: the number and carrier are pulled out automatically.",
-      "135 carriers recognised on the device, with confidence and a manual picker.",
-      "A journey map linked to the timeline, built with MapKit and Liquid Glass on iOS 26.",
-      "Gmail import that reads shipping emails on the phone, never on a server.",
-      "A zero-dependency TypeScript server with 17TRACK integration, webhooks, retries and rate limits. Over 150 automated tests across app and server."
-    ],
-    role: "Solo: product, design system, iOS app and backend.",
-    focus: "In active development. The code is private for now.",
-    tags: ["SwiftUI", "MapKit", "Liquid Glass", "TypeScript", "Node", "SQLite", "Accessibility"],
-    links: []
+    image: "assets/wall/parcel.jpg",
+    tags: ["SwiftUI", "MapKit", "Liquid Glass", "TypeScript", "SQLite"],
+    en: {
+      cat: "Personal project · iOS app + server", title: "ParcelWatch",
+      desc: "Every delivery, in view. An iOS app to follow parcels from any store and carrier in one place: couriers, national posts, cross-border networks and the handoffs between them.",
+      points: [
+        "Paste a bare tracking number, a whole seller message (Vinted, Subito, Amazon…) or a link: number and carrier are pulled out automatically.",
+        "135 carriers recognised on the device, with a confidence score and a manual picker.",
+        "A journey map linked to the timeline, built with MapKit and Liquid Glass on iOS 26.",
+        "Gmail import that reads shipping emails on the phone, never on a server.",
+        "A zero-dependency TypeScript server with 17TRACK integration. Over 150 automated tests."
+      ],
+      role: "Solo: product, design system, iOS app and backend.",
+      outcome: "In active development. The code is private for now."
+    },
+    it: {
+      cat: "Progetto personale · App iOS + server", title: "ParcelWatch",
+      desc: "Ogni consegna, sotto controllo. Un’app iOS per seguire in un unico posto i pacchi di qualsiasi negozio e corriere: corrieri, poste nazionali, reti internazionali e i passaggi tra l’uno e l’altro.",
+      points: [
+        "Incolli un numero di tracking, l’intero messaggio di un venditore (Vinted, Subito, Amazon…) o un link: numero e corriere vengono estratti da soli.",
+        "135 corrieri riconosciuti sul dispositivo, con un punteggio di affidabilità e la scelta manuale.",
+        "Una mappa del viaggio collegata alla timeline, con MapKit e Liquid Glass su iOS 26.",
+        "Import da Gmail che legge le email di spedizione sul telefono, mai su un server.",
+        "Un server TypeScript senza dipendenze con integrazione 17TRACK. Oltre 150 test automatici."
+      ],
+      role: "Da solo: prodotto, design system, app iOS e backend.",
+      outcome: "In sviluppo. Per ora il codice è privato."
+    }
   },
   commutesync: {
-    category: "Hackathon · Rovereto · Team VibeCoders",
-    title: "CommuteSync",
-    description: "An AI-powered commute orchestrator built at a hackathon in Rovereto on the Municipality of Rovereto’s open data, so that daily trips around the city line up better.",
-    points: [],
-    role: "Member of team VibeCoders.",
-    focus: "Top 10.",
-    tags: ["AI", "Open data", "Hackathon", "Teamwork"],
-    links: []
+    image: "assets/wall/commute.jpg",
+    tags: ["AI", "Open data", "Hackathon"],
+    en: { cat: "Hackathon · Rovereto · Team VibeCoders", title: "CommuteSync", desc: "An AI-powered commute orchestrator built at a hackathon in Rovereto on the Municipality of Rovereto’s open data, so that daily trips around the city line up better.", points: [], role: "Member of team VibeCoders.", outcome: "Top 10." },
+    it: { cat: "Hackathon · Rovereto · Team VibeCoders", title: "CommuteSync", desc: "Un orchestratore di spostamenti basato sull’AI, costruito a un hackathon a Rovereto sugli open data del Comune, per far combaciare meglio gli spostamenti quotidiani in città.", points: [], role: "Membro del team VibeCoders.", outcome: "Top 10." }
   },
   morselink: {
-    category: "Embedded Software for the IoT · UniTN · 2026/27",
-    title: "MorseLink",
-    description: "A two-channel Morse code link between two Arduino boards. Type a sentence on the PC and it travels at the same time as laser pulses and as a 2 kHz tone. The receiver decodes both channels on its own and shows the two transcripts side by side, so light and sound can be compared.",
-    points: [
-      "A hardware-independent core library, unit-tested on the PC before it ever touches a board.",
-      "A fixed-point Goertzel detector for the audio tone and an adaptive decoder that follows the sender’s speed.",
-      "Interrupt-driven sampling on an ATmega328P, with a lock-free queue between the ISR and the main loop.",
-      "A trainer mode on the roadmap: key a letter with a button and get it graded."
-    ],
-    role: "Course project: firmware, the shared Morse library and tests.",
-    focus: "In development. The emitter is complete and the receiver decodes both channels.",
-    tags: ["C++", "Arduino", "PlatformIO", "DSP", "Embedded"],
-    links: []
+    image: "assets/wall/morse.jpg",
+    tags: ["C++", "Arduino", "PlatformIO", "DSP"],
+    en: {
+      cat: "Embedded Software for the IoT · UniTN", title: "MorseLink",
+      desc: "A two-channel Morse code link between two Arduino boards. A sentence typed on the PC travels at the same time as laser pulses and as a 2 kHz tone; the receiver decodes both channels and shows the two transcripts side by side.",
+      points: [
+        "A hardware-independent core library, unit-tested on the PC before it touches a board.",
+        "A fixed-point Goertzel detector for the tone and an adaptive decoder that follows the sender’s speed.",
+        "Interrupt-driven sampling on an ATmega328P with a lock-free queue between ISR and main loop."
+      ],
+      role: "Course project: firmware, the shared Morse library and tests.", outcome: "In development: emitter done, receiver decodes both channels."
+    },
+    it: {
+      cat: "Embedded Software for the IoT · UniTN", title: "MorseLink",
+      desc: "Un collegamento Morse a due canali tra due schede Arduino. Una frase scritta sul PC viaggia insieme come impulsi laser e come tono a 2 kHz; il ricevitore decodifica entrambi i canali e mostra le due trascrizioni affiancate.",
+      points: [
+        "Una libreria di base indipendente dall’hardware, testata sul PC prima di finire su una scheda.",
+        "Un rilevatore Goertzel in virgola fissa per il tono e un decoder adattivo che segue la velocità di chi trasmette.",
+        "Campionamento a interrupt su ATmega328P con una coda lock-free tra ISR e loop principale."
+      ],
+      role: "Progetto del corso: firmware, libreria Morse condivisa e test.", outcome: "In sviluppo: emettitore completo, il ricevitore decodifica entrambi i canali."
+    }
   },
   hexsort: {
-    category: "Mobile game · Unity 6",
-    title: "HexSortPuzzle",
-    description: "A hexagon color-sort puzzle for phones: stack, move and merge tiles until the board clicks into place. A side project to learn Unity and game feel.",
-    points: [],
-    role: "Solo: game design and Unity build.",
-    focus: "Prototype in progress.",
-    tags: ["Unity", "C#", "Mobile", "Game design"],
-    links: []
+    image: "assets/wall/hex.jpg",
+    tags: ["Unity", "C#", "Mobile"],
+    en: { cat: "Mobile game · Unity 6", title: "HexSortPuzzle", desc: "A hexagon color-sort puzzle for phones: stack, move and merge tiles until the board clicks into place. A side project to learn Unity and game feel.", points: [], role: "Solo: game design and Unity build.", outcome: "Prototype in progress." },
+    it: { cat: "Gioco mobile · Unity 6", title: "HexSortPuzzle", desc: "Un puzzle di esagoni colorati per smartphone: impili, sposti e unisci le tessere finché la griglia non torna in ordine. Un progetto parallelo per imparare Unity e la sensazione di gioco.", points: [], role: "Da solo: game design e sviluppo in Unity.", outcome: "Prototipo in corso." }
   }
 };
 
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+/* ---------- Setup ---------- */
+const root = document.documentElement;
+const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+const hasGsap = () => window.gsap && window.ScrollTrigger;
+if (reduced) root.classList.add("reduced");
+let lang = (() => {
+  try { const saved = localStorage.getItem("lang"); if (saved) return saved; } catch (e) {}
+  return (navigator.language || "en").toLowerCase().startsWith("it") ? "it" : "en";
+})();
+let litTriggers = [];
 
-function applyCopy(locale) {
-  const dictionary = copy[locale] || copy.en;
-  document.documentElement.lang = locale;
-  document.querySelectorAll("[data-copy]").forEach((element) => {
-    const key = element.dataset.copy;
-    if (dictionary[key]) element.innerHTML = dictionary[key];
-  });
-}
-
-function initNavigation() {
-  const toggle = document.querySelector(".menu-toggle");
-  const nav = document.querySelector(".navigation");
-  if (!toggle || !nav) return;
-  const closeMenu = () => {
-    toggle.setAttribute("aria-expanded", "false");
-    nav.classList.remove("is-open");
-  };
-  toggle.addEventListener("click", () => {
-    const open = toggle.getAttribute("aria-expanded") !== "true";
-    toggle.setAttribute("aria-expanded", String(open));
-    nav.classList.toggle("is-open", open);
-  });
-  nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") closeMenu();
-  });
-}
-
-function initProjectDialog() {
-  const dialog = document.querySelector("#project-dialog");
-  if (!dialog) return;
-  const $ = (id) => dialog.querySelector(id);
-  const make = (tag, text, cls) => { const el = document.createElement(tag); el.textContent = text; if (cls) el.className = cls; return el; };
-  let lastTrigger = null;
-  const open = (key, trigger) => {
-    const d = projectDetails[key];
-    if (!d) return;
-    lastTrigger = trigger;
-    $("#dialog-category").textContent = d.category;
-    $("#dialog-title").textContent = d.title;
-    $("#dialog-description").textContent = d.description;
-    $("#dialog-role").textContent = d.role;
-    $("#dialog-focus").textContent = d.focus;
-    const media = $("#dialog-media");
-    if (d.image) {
-      const img = $("#dialog-image");
-      img.src = d.image; img.alt = d.caption || d.title;
-      $("#dialog-caption").textContent = d.caption || "";
-      media.classList.toggle("is-small", Boolean(d.imageSmall));
-      media.hidden = false;
-    } else media.hidden = true;
-    $("#dialog-points").replaceChildren(...(d.points || []).map((p) => make("li", p)));
-    $("#dialog-points").hidden = !(d.points && d.points.length);
-    $("#dialog-tags").replaceChildren(...d.tags.map((t) => make("span", t)));
-    const links = $("#dialog-links");
-    links.replaceChildren(...(d.links || []).map((l) => {
-      const a = make("a", l.label, "button button--primary");
-      a.href = l.href; a.target = "_blank"; a.rel = "noopener";
-      a.append(make("span", "↗", "button__arrow"));
-      return a;
-    }));
-    links.hidden = !(d.links && d.links.length);
-    dialog.showModal();
-    dialog.scrollTop = 0;
-    document.body.classList.add("dialog-open");
-  };
-  document.querySelectorAll("[data-project]").forEach((el) => {
-    el.addEventListener("click", (e) => { if (e.target.closest("a")) return; open(el.dataset.project, el); });
-    if (el.tagName !== "BUTTON") el.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(el.dataset.project, el); }
-    });
-  });
-  dialog.addEventListener("close", () => {
-    document.body.classList.remove("dialog-open");
-    if (lastTrigger) lastTrigger.focus({ preventScroll: true });
-  });
-  dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
-}
-
-function initHeader() {
-  const header = document.querySelector(".site-header");
-  if (!header) return;
-  let ticking = false;
-  const update = () => { header.classList.toggle("is-scrolled", window.scrollY > 40); ticking = false; };
-  window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  update();
-}
-
-function initWorkMotion() {
-  if (reducedMotion || !window.gsap || !window.ScrollTrigger) return;
-  gsap.utils.toArray(".project-card__visual--junction img").forEach((img) => {
-    gsap.fromTo(img, { yPercent: -4, scale: 1.08 }, {
-      yPercent: 4, scale: 1.08, ease: "none",
-      scrollTrigger: { trigger: img.closest(".project-card"), start: "top bottom", end: "bottom top", scrub: .6 }
-    });
-  });
-  gsap.utils.toArray(".project-card__visual").forEach((visual) => {
-    gsap.fromTo(visual, { clipPath: "inset(12% 6% 12% 6% round 6px)" }, {
-      clipPath: "inset(0% 0% 0% 0% round 6px)", duration: 1.2, ease: "power3.out",
-      scrollTrigger: { trigger: visual, start: "top 88%", once: true }
-    });
-  });
-}
-
-function initCounters() {
-  const counters = document.querySelectorAll("[data-count]");
-  const setFinal = (element) => { element.textContent = element.dataset.count; };
-  if (reducedMotion || !window.gsap || !window.ScrollTrigger) {
-    counters.forEach(setFinal);
-    return;
-  }
-  gsap.registerPlugin(ScrollTrigger);
-  counters.forEach((element) => {
-    element.textContent = "0";
-    const number = { value: 0 };
-    gsap.to(number, {
-      value: Number(element.dataset.count),
-      duration: 1.4,
-      ease: "power2.out",
-      snap: { value: 1 },
-      scrollTrigger: { trigger: element, start: "top 88%", once: true },
-      onUpdate: () => { element.textContent = String(number.value); }
-    });
-  });
-}
-
-function initReveals() {
-  const items = document.querySelectorAll(".reveal");
-  if (reducedMotion) return;
-  if (window.gsap && window.ScrollTrigger) {
-    gsap.registerPlugin(ScrollTrigger);
-    items.forEach((item) => {
-      gsap.fromTo(item, { y: 24, opacity: 0 }, {
-        y: 0, opacity: 1, duration: .85, ease: "power3.out",
-        scrollTrigger: { trigger: item, start: "top 89%", once: true }
-      });
-    });
-    return;
-  }
-  const observer = new IntersectionObserver((entries, currentObserver) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = "1";
-        entry.target.style.transform = "translateY(0)";
-        currentObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: .12 });
-  items.forEach((item) => {
-    item.style.opacity = "0";
-    item.style.transform = "translateY(20px)";
-    item.style.transition = "opacity .7s ease, transform .7s cubic-bezier(.16,1,.3,1)";
-    observer.observe(item);
-  });
-}
-
-function initIntro() {
-  const page = document.documentElement;
-  const preloader = document.querySelector(".preloader");
-  if (reducedMotion || !window.gsap || !preloader) return;
-  page.classList.add("is-loading");
-  const name = preloader.querySelector(".preloader__name");
-  const dot = preloader.querySelector(".preloader__dot");
-  const timeline = gsap.timeline({
-    defaults: { ease: "power3.inOut" },
-    onComplete: () => {
-      page.classList.remove("is-loading");
-      preloader.style.display = "none";
-      document.querySelectorAll(".hero__main, .hero__motto-wrap, .hero__bottom").forEach((element) => {
-        gsap.set(element, { clearProps: "opacity,transform" });
-      });
-    }
-  });
-  timeline.set(dot, { scale: 0, transformOrigin: "center" })
-    .to(dot, { scale: 520, duration: .56, ease: "power3.in" })
-    .to(name, { clipPath: "inset(0 0% 0 0)", duration: .42, ease: "power4.out" }, "-=.12")
-    .to({}, { duration: .16 })
-    .to(preloader, { yPercent: -100, duration: .72, ease: "power4.inOut" })
-    .set(preloader, { display: "none" });
-  gsap.fromTo(".hero__kicker, .hero__title-line, .hero__intro, .hero__actions", { y: 24, opacity: 0 }, {
-    y: 0, opacity: 1, duration: .76, stagger: .08, delay: 1.04, ease: "power3.out"
-  });
-  gsap.fromTo(".hero__motto-wrap", { scale: .94, opacity: 0 }, { scale: 1, opacity: 1, duration: .95, delay: 1.2, ease: "power3.out" });
-  gsap.fromTo(".hero__motto-word", { y: 25, opacity: 0, rotate: 2 }, {
-    y: 0, opacity: 1, rotate: 0, duration: .72, stagger: .15, delay: 1.36, ease: "power3.out"
-  });
-  gsap.fromTo(".hero__bottom", { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: .7, delay: 1.4, ease: "power3.out" });
-}
-
-function initHeroMotion() {
-  if (reducedMotion || !window.gsap || !window.ScrollTrigger) return;
-  gsap.registerPlugin(ScrollTrigger);
-  gsap.to(".hero__title", {
-    scale: 1.04, y: -16, transformOrigin: "left center", ease: "none",
-    scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: .6 }
-  });
-  gsap.to(".hero__motto-wrap", {
-    y: 40, ease: "none",
-    scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: .7 }
-  });
-}
-
-function initPointerEffects() {
-  const glow = document.querySelector(".hero__glow");
-  if (finePointer) {
-    document.body.classList.add("has-custom-cursor");
-    const cursor = document.querySelector(".cursor");
-    const label = cursor.querySelector(".cursor__label");
-    let pointerX = -100;
-    let pointerY = -100;
-    let frame = 0;
-    window.addEventListener("pointermove", (event) => {
-      pointerX = event.clientX;
-      pointerY = event.clientY;
-      if (!frame) {
-        frame = requestAnimationFrame(() => {
-          cursor.style.left = pointerX + "px";
-          cursor.style.top = pointerY + "px";
-          cursor.classList.add("is-visible");
-          frame = 0;
+/* ---------- i18n ---------- */
+function splitWords(el) {
+  const walk = (node) => {
+    [...node.childNodes].forEach((child) => {
+      if (child.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        child.textContent.split(/(\s+)/).forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) frag.append(part);
+          else { const s = document.createElement("span"); s.className = "w"; s.textContent = part; frag.append(s); }
         });
-      }
-    }, { passive: true });
-    document.querySelectorAll("a, button, .project-card, .more-work__row").forEach((element) => {
-      element.addEventListener("pointerenter", () => {
-        cursor.classList.add("is-active");
-        label.textContent = element.matches(".project-card, .more-work__row") ? "VIEW" : "";
-      });
-      element.addEventListener("pointerleave", () => {
-        cursor.classList.remove("is-active");
-        label.textContent = "";
-      });
+        child.replaceWith(frag);
+      } else if (child.nodeType === 1 && child.tagName !== "BR") walk(child);
     });
-    document.addEventListener("pointerleave", () => cursor.classList.remove("is-visible"));
+  };
+  walk(el);
+}
+
+function applyLang(next) {
+  lang = next;
+  const dict = copy[lang];
+  root.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const v = dict[el.dataset.i18n];
+    if (v !== undefined) el.innerHTML = v;
+  });
+  document.querySelectorAll(".nav__lang span").forEach((s) => s.classList.toggle("is-on", s.dataset.lang === lang));
+  document.querySelectorAll(".lit, .lit-words").forEach(splitWords);
+  try { localStorage.setItem("lang", lang); } catch (e) {}
+  initLit();
+}
+
+/* ---------- Scroll-lit headings ---------- */
+function initLit() {
+  litTriggers.forEach((t) => t.kill());
+  litTriggers = [];
+  if (reduced || !hasGsap()) {
+    document.querySelectorAll(".lit .w, .lit-words .w").forEach((w) => { w.style.opacity = 1; });
+    return;
   }
-  if (glow && finePointer && !reducedMotion) {
-    let frame = 0;
-    let x = 0;
-    let y = 0;
-    window.addEventListener("pointermove", (event) => {
-      x = (event.clientX / window.innerWidth - .5) * 22;
-      y = (event.clientY / window.innerHeight - .5) * 18;
-      if (!frame) frame = requestAnimationFrame(() => {
-        glow.style.transform = "translate3d(" + x + "px," + y + "px,0)";
-        frame = 0;
-      });
-    }, { passive: true });
+  document.querySelectorAll(".lit, .lit-words").forEach((el) => {
+    const words = el.querySelectorAll(".w");
+    const tween = gsap.fromTo(words, { opacity: .14 }, {
+      opacity: 1, ease: "none", stagger: .1,
+      scrollTrigger: { trigger: el, start: "top 85%", end: el.classList.contains("lit") ? "bottom 55%" : "bottom 60%", scrub: .4 }
+    });
+    litTriggers.push(tween.scrollTrigger);
+  });
+  ScrollTrigger.refresh();
+}
+
+/* ---------- Smooth scroll ---------- */
+let lenis = null;
+function initScroll() {
+  if (reduced || !window.Lenis) return;
+  lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+  if (hasGsap()) {
+    lenis.on("scroll", ScrollTrigger.update);
+    gsap.ticker.add((t) => lenis.raf(t * 1000));
+    gsap.ticker.lagSmoothing(0);
+  } else {
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
   }
-  if (finePointer && !reducedMotion) {
-    document.querySelectorAll(".magnetic").forEach((element) => {
-      element.addEventListener("pointermove", (event) => {
-        const rect = element.getBoundingClientRect();
-        const x = event.clientX - rect.left - rect.width / 2;
-        const y = event.clientY - rect.top - rect.height / 2;
-        element.style.transform = "translate3d(" + x * .12 + "px," + y * .18 + "px,0)";
-      });
-      element.addEventListener("pointerleave", () => { element.style.transform = ""; });
-    });
-    document.querySelectorAll(".project-card__visual").forEach((card) => {
-      card.addEventListener("pointermove", (event) => {
-        const rect = card.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width - .5;
-        const y = (event.clientY - rect.top) / rect.height - .5;
-        card.style.transform = "perspective(1000px) rotateX(" + (-y * 2.4) + "deg) rotateY(" + (x * 2.4) + "deg)";
-      });
-      card.addEventListener("pointerleave", () => { card.style.transform = ""; });
-    });
+  document.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener("click", (e) => {
+    const id = a.getAttribute("href");
+    const target = id === "#top" ? 0 : document.querySelector(id);
+    if (target === null) return;
+    e.preventDefault();
+    lenis.scrollTo(target, { offset: id === "#top" ? 0 : -20 });
+  }));
+}
+
+/* ---------- Intro ---------- */
+function initIntro() {
+  const loader = document.querySelector(".loader");
+  if (reduced || !hasGsap()) { loader.remove(); return; }
+  document.body.classList.add("no-scroll");
+  lenis && lenis.stop();
+  const tl = gsap.timeline({ defaults: { ease: "power4.out" }, onComplete: () => {
+    document.body.classList.remove("no-scroll");
+    lenis && lenis.start();
+  } });
+  tl.to(".loader__word", { clipPath: "inset(0 0% 0 0)", duration: .7, ease: "power3.inOut" })
+    .to(".loader__dot", { scale: 3, duration: .3, ease: "power2.in" }, "-=.1")
+    .to(".loader", { yPercent: -100, duration: .8, ease: "power4.inOut" })
+    .add(() => loader.remove())
+    .from(".line__in", { yPercent: 110, duration: 1.1, stagger: .1 }, "-=.45")
+    .from(".hero__sub, .hero__cta", { y: 24, opacity: 0, duration: .9, stagger: .08 }, "-=.8")
+    .from(".hero__photo", { y: 80, opacity: 0, duration: 1.3 }, "-=1")
+    .from(".wire", { strokeDashoffset: 400, opacity: 0, duration: 1.4, ease: "power2.out" }, "-=1")
+    .from(".glass--left", { x: -60, opacity: 0, duration: 1 }, "-=1.1")
+    .from(".glass--right", { x: 60, opacity: 0, duration: 1 }, "-=.9")
+    .from(".float-shot", { scale: .6, opacity: 0, duration: .9, stagger: .1 }, "-=.9")
+    .from(".hero__chips, .hero__foot", { opacity: 0, y: 20, duration: .8 }, "-=.7");
+}
+
+/* ---------- Hero motion ---------- */
+function initHero() {
+  if (reduced || !hasGsap()) return;
+  gsap.to(".glass--left", { y: -14, duration: 3.2, ease: "sine.inOut", yoyo: true, repeat: -1 });
+  gsap.to(".glass--right", { y: 14, duration: 3.6, ease: "sine.inOut", yoyo: true, repeat: -1 });
+  gsap.utils.toArray(".float-shot").forEach((el, i) => gsap.to(el, { y: i % 2 ? 10 : -10, duration: 2.6 + i * .4, ease: "sine.inOut", yoyo: true, repeat: -1 }));
+  gsap.to(".hero__title", { yPercent: -30, opacity: .2, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
+  gsap.to(".hero__photo", { yPercent: 8, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
+  if (fine) {
+    const layers = [[".glass--left", 18], [".glass--right", -18], [".float-shot--a", 26], [".float-shot--b", -26], [".float-shot--c", 14]];
+    const setters = layers.map(([sel, d]) => ({ x: gsap.quickTo(sel, "x", { duration: .9, ease: "power3" }), d }));
+    window.addEventListener("pointermove", (e) => {
+      const nx = e.clientX / innerWidth - .5;
+      setters.forEach(({ x, d }) => x(nx * d));
+    }, { passive: true });
   }
 }
 
-function init() {
-  applyCopy(document.documentElement.dataset.locale || "en");
-  initNavigation();
-  initProjectDialog();
-  initHeader();
-  initCounters();
-  initReveals();
+/* ---------- Work wall ---------- */
+function initWall() {
+  const rows = document.querySelectorAll(".wall__row");
+  if (!rows.length) return;
+  if (reduced || !hasGsap()) return;
+  rows.forEach((row) => {
+    const dir = Number(row.dataset.dir);
+    const loop = gsap.fromTo(row, { xPercent: dir < 0 ? 0 : -50 }, { xPercent: dir < 0 ? -50 : 0, duration: 60, ease: "none", repeat: -1 });
+    ScrollTrigger.create({
+      trigger: ".wall", start: "top bottom", end: "bottom top",
+      onUpdate: (self) => gsap.to(loop, { timeScale: 1 + Math.min(Math.abs(self.getVelocity()) / 300, 6), duration: .2, overwrite: true, onComplete: () => gsap.to(loop, { timeScale: 1, duration: 1 }) })
+    });
+  });
+}
+
+/* ---------- Reveals & counters ---------- */
+function initReveals() {
+  if (reduced || !hasGsap()) return;
+  gsap.utils.toArray(".card, .more__row, .timeline li, .photo, .about__text > *").forEach((el) => {
+    gsap.from(el, { y: 40, opacity: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 90%", once: true } });
+  });
+  gsap.utils.toArray(".card__media img").forEach((img) => {
+    gsap.fromTo(img, { yPercent: -5 }, { yPercent: 5, ease: "none", scrollTrigger: { trigger: img, start: "top bottom", end: "bottom top", scrub: true } });
+  });
+  document.querySelectorAll("[data-count]").forEach((el) => {
+    const n = { v: 0 };
+    el.textContent = "0";
+    gsap.to(n, { v: Number(el.dataset.count), duration: 1.4, ease: "power2.out", snap: { v: 1 }, scrollTrigger: { trigger: el, start: "top 90%", once: true }, onUpdate: () => { el.textContent = n.v; } });
+  });
+  gsap.fromTo(".footer__big", { xPercent: 4 }, { xPercent: -4, ease: "none", scrollTrigger: { trigger: ".footer", start: "top bottom", end: "bottom bottom", scrub: true } });
+}
+
+/* ---------- Nav ---------- */
+function initNav() {
+  const nav = document.querySelector(".nav");
+  const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 30);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  document.querySelectorAll(".nav__lang").forEach((b) => b.addEventListener("click", () => applyLang(lang === "en" ? "it" : "en")));
+  const burger = document.querySelector(".nav__burger");
+  const menu = document.querySelector("#mobile-menu");
+  const setMenu = (open) => {
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    menu.hidden = !open;
+    document.body.classList.toggle("no-scroll", open);
+    open ? lenis && lenis.stop() : lenis && lenis.start();
+  };
+  burger.addEventListener("click", () => setMenu(burger.getAttribute("aria-expanded") !== "true"));
+  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !menu.hidden) setMenu(false); });
+}
+
+/* ---------- Project sheet ---------- */
+function initSheet() {
+  const sheet = document.querySelector("#sheet");
+  const $ = (s) => sheet.querySelector(s);
+  const el = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+  let trigger = null;
+  const open = (key, from) => {
+    const p = projects[key];
+    if (!p) return;
+    const t = p[lang];
+    trigger = from;
+    $("#sheet-cat").textContent = t.cat;
+    $("#sheet-title").textContent = t.title;
+    $("#sheet-desc").textContent = t.desc;
+    $("#sheet-role").textContent = t.role;
+    $("#sheet-outcome").textContent = t.outcome;
+    $("#sheet-points").replaceChildren(...t.points.map((x) => el("li", x)));
+    $("#sheet-tags").replaceChildren(...p.tags.map((x) => el("span", x)));
+    const media = $("#sheet-media");
+    if (p.image) { $("#sheet-img").src = p.image; $("#sheet-img").alt = t.title; media.hidden = false; } else media.hidden = true;
+    const links = $("#sheet-links");
+    links.replaceChildren();
+    if (p.repo) {
+      const a = el("a", copy[lang]["sheet.code"], "pill pill--light");
+      a.href = p.repo; a.target = "_blank"; a.rel = "noopener";
+      a.append(el("span", "↗", "pill__arrow"));
+      links.append(a);
+    }
+    sheet.showModal();
+    sheet.scrollTop = 0;
+    lenis && lenis.stop();
+  };
+  document.querySelectorAll("[data-project]").forEach((b) => b.addEventListener("click", () => open(b.dataset.project, b)));
+  $(".sheet__close").addEventListener("click", () => sheet.close());
+  sheet.addEventListener("click", (e) => { if (e.target === sheet) sheet.close(); });
+  sheet.addEventListener("close", () => { lenis && lenis.start(); trigger && trigger.focus({ preventScroll: true }); });
+}
+
+/* ---------- Magnetic buttons ---------- */
+function initMagnetic() {
+  if (!fine || reduced) return;
+  document.querySelectorAll(".pill").forEach((b) => {
+    b.addEventListener("pointermove", (e) => {
+      const r = b.getBoundingClientRect();
+      b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .15}px, ${(e.clientY - r.top - r.height / 2) * .25}px)`;
+    });
+    b.addEventListener("pointerleave", () => { b.style.transform = ""; });
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  if (hasGsap()) gsap.registerPlugin(ScrollTrigger);
+  document.querySelector("#year").textContent = new Date().getFullYear();
+  initScroll();
+  applyLang(lang);
+  initNav();
+  initSheet();
   initIntro();
-  initHeroMotion();
-  initWorkMotion();
-  initPointerEffects();
-  document.querySelector("#year").textContent = String(new Date().getFullYear());
-}
-
-document.addEventListener("DOMContentLoaded", init);
+  initHero();
+  initWall();
+  initReveals();
+  initMagnetic();
+});

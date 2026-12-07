@@ -1,301 +1,258 @@
 <!doctype html>
-<html lang="en" class="js" data-locale="en">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#11120f">
-    <meta name="description" content="Omar Idrissi is a Computer, Communication and Electronic Engineering student at the University of Trento, building full-stack apps, AI agents, robots and iOS products.">
+    <meta name="theme-color" content="#0a0a0a">
+    <title>Omar Idrissi — Sic parvis magna</title>
+    <meta name="description" content="Omar Idrissi, engineering student at the University of Trento. Full-stack apps, voice agents, robots and an iOS app of his own.">
     <meta name="author" content="Omar Idrissi">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Omar Idrissi — Sic parvis magna">
-    <meta property="og:description" content="Software, ideas and small beginnings. The portfolio of Omar Idrissi.">
+    <meta property="og:description" content="Full-stack apps, voice agents, robots and an iOS app of my own. Engineering student in Trento.">
     <meta property="og:url" content="https://omaridrissi.me/">
     <meta property="og:image" content="https://omaridrissi.me/assets/og-card.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Omar Idrissi — Sic parvis magna">
-    <meta name="twitter:description" content="Software, ideas and small beginnings. The portfolio of Omar Idrissi.">
     <meta name="twitter:image" content="https://omaridrissi.me/assets/og-card.png">
     <link rel="canonical" href="https://omaridrissi.me/">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="preload" href="assets/fonts/inter-tight-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/omar-cutout.webp" as="image">
     <link rel="stylesheet" href="css/style.css">
-    <title>Omar Idrissi — Sic parvis magna</title>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>document.documentElement.classList.add("js");</script>
+    <script defer src="js/vendor/gsap.min.js"></script>
+    <script defer src="js/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="js/vendor/lenis.min.js"></script>
     <script defer src="js/main.js"></script>
   </head>
   <body>
-    <a class="skip-link" href="#main" data-copy="skip">Skip to content</a>
-    <div class="preloader" aria-hidden="true">
-      <span class="preloader__dot"></span>
-      <p class="preloader__name">Omar Idrissi</p>
-      <span class="preloader__index">PORTFOLIO&nbsp; / &nbsp;2026</span>
-    </div>
-    <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
-    <div class="grain" aria-hidden="true"></div>
-    <div class="ambient ambient--one" aria-hidden="true"></div>
-    <div class="ambient ambient--two" aria-hidden="true"></div>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Omar Idrissi, home">
-        <span class="brand__mark" aria-hidden="true"><i></i></span>
-        <span class="brand__name">Omar Idrissi</span>
+    <div class="loader" aria-hidden="true">
+      <div class="loader__inner"><span class="loader__dot"></span><span class="loader__word">Sic parvis magna</span></div>
+    </div>
+
+    <header class="nav">
+      <a class="nav__brand" href="#top" aria-label="Omar Idrissi, back to top">
+        <span class="nav__mark">oi</span><span class="nav__name">omar idrissi</span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="menu-toggle__text" data-copy="nav.menu">Menu</span>
-        <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
-      </button>
-      <nav class="navigation" id="primary-nav" aria-label="Main navigation">
-        <a href="#about" data-copy="nav.about">About</a>
-        <a href="#work" data-copy="nav.work">Work</a>
-        <a href="#journey" data-copy="nav.journey">Journey</a>
-        <a class="navigation__contact" href="#contact"><span data-copy="nav.contact">Let’s talk</span><span aria-hidden="true">↗</span></a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#journey" data-i18n="nav.journey">Journey</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <button class="nav__lang" type="button" aria-label="Switch language"><span data-lang="en">EN</span><i>/</i><span data-lang="it">IT</span></button>
       </nav>
+      <button class="nav__burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><i></i><i></i></button>
     </header>
+    <div class="menu" id="mobile-menu" hidden>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#journey" data-i18n="nav.journey">Journey</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <button class="nav__lang nav__lang--menu" type="button"><span data-lang="en">EN</span><i>/</i><span data-lang="it">IT</span></button>
+    </div>
+
+    <a class="side-tab" href="mailto:omaridrissiwork@gmail.com" aria-label="Email Omar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h18v11H3z M3 7l9 6.5L21 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Email</span></a>
 
     <main id="main">
+      <!-- HERO -->
       <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="hero__glow" aria-hidden="true"></div>
-        <div class="hero__topline">
-          <span class="eyebrow"><span class="status-dot"></span><span data-copy="hero.availability">Curious by nature. Building in Trento.</span></span>
-          <span class="hero__issue">PORTFOLIO <span>—</span> 2026</span>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span class="line__in">Sic parvis</span></span>
+          <span class="line"><span class="line__in">magna.</span></span>
+        </h1>
+        <p class="hero__sub" data-i18n="hero.sub">Greatness from small beginnings. I’m Omar, an engineering student in Trento building full-stack apps, voice agents and robots that work outside the slide deck.</p>
+        <div class="hero__cta">
+          <a class="pill pill--light" href="mailto:omaridrissiwork@gmail.com"><span data-i18n="hero.email">Email me</span><span class="pill__arrow" aria-hidden="true">→</span></a>
+          <a class="pill pill--dark" href="#work"><span class="pill__play" aria-hidden="true"></span><span data-i18n="hero.work">See my work</span></a>
         </div>
-        <div class="hero__grid">
-          <div class="hero__main">
-            <p class="hero__kicker" data-copy="hero.kicker">Computer · Communication · Electronic Engineering</p>
-            <h1 class="hero__title" id="hero-title">
-              <span class="hero__title-line">Omar</span>
-              <span class="hero__title-line hero__title-line--last">Idrissi<span class="hero__period">.</span></span>
-            </h1>
-            <p class="hero__intro" data-copy="hero.intro">I turn curious questions into useful software, playful products and things worth sharing.</p>
-            <div class="hero__actions">
-              <a class="button button--primary magnetic" href="#work"><span data-copy="hero.ctaWork">See my work</span><span class="button__arrow" aria-hidden="true">↘</span></a>
-              <a class="text-link magnetic" href="#contact"><span data-copy="hero.ctaContact">Contact me</span><span aria-hidden="true">↗</span></a>
+
+        <div class="hero__stage" aria-hidden="true">
+          <svg class="hero__wires" viewBox="0 0 1440 520" preserveAspectRatio="none">
+            <path class="wire" d="M250 150 C 300 300, 420 360, 560 380"/>
+            <path class="wire" d="M1190 200 C 1150 330, 1020 380, 880 390"/>
+            <path class="wire wire--faint" d="M420 470 C 520 450, 600 440, 640 430"/>
+            <path class="wire wire--faint" d="M1010 470 C 930 455, 860 445, 820 438"/>
+          </svg>
+          <div class="hero__chips">
+            <div class="chips__track">
+              <span class="chip"><b data-i18n="chip.1">Full-stack apps</b><i data-i18n="chip.1s">FastAPI · JS</i></span>
+              <span class="chip"><b data-i18n="chip.2">Voice agents</b><i data-i18n="chip.2s">ElevenLabs</i></span>
+              <span class="chip"><b data-i18n="chip.3">Robotics</b><i data-i18n="chip.3s">SO-101 · OpenVINO</i></span>
+              <span class="chip"><b data-i18n="chip.4">iOS apps</b><i data-i18n="chip.4s">SwiftUI</i></span>
+              <span class="chip"><b data-i18n="chip.5">Embedded</b><i data-i18n="chip.5s">Arduino · C++</i></span>
+              <span class="chip"><b data-i18n="chip.1">Full-stack apps</b><i data-i18n="chip.1s">FastAPI · JS</i></span>
+              <span class="chip"><b data-i18n="chip.2">Voice agents</b><i data-i18n="chip.2s">ElevenLabs</i></span>
+              <span class="chip"><b data-i18n="chip.3">Robotics</b><i data-i18n="chip.3s">SO-101 · OpenVINO</i></span>
+              <span class="chip"><b data-i18n="chip.4">iOS apps</b><i data-i18n="chip.4s">SwiftUI</i></span>
+              <span class="chip"><b data-i18n="chip.5">Embedded</b><i data-i18n="chip.5s">Arduino · C++</i></span>
             </div>
           </div>
-          <div class="hero__motto-wrap">
-            <div class="hero__orbit" aria-hidden="true">
-              <span class="orbit__ring orbit__ring--outer"></span>
-              <span class="orbit__ring orbit__ring--inner"></span>
-              <span class="orbit__cross orbit__cross--one"></span>
-              <span class="orbit__cross orbit__cross--two"></span>
-              <span class="orbit__spark orbit__spark--one"></span>
-              <span class="orbit__spark orbit__spark--two"></span>
-              <span class="orbit__core"><i></i></span>
-              <span class="orbit__label orbit__label--top">A PERSONAL MOTTO</span>
-              <span class="orbit__label orbit__label--bottom">FROM THE SMALL, THE GREAT</span>
-            </div>
-            <div class="hero__motto">
-              <span class="hero__motto-small"><span class="hero__motto-word">Sic</span> <span class="hero__motto-word">parvis</span></span>
-              <span class="hero__motto-big"><span class="hero__motto-word">magna</span><span class="hero__period">.</span></span>
-              <span class="hero__translation" data-copy="hero.translation">Greatness from small beginnings</span>
-            </div>
-            <span class="hero__motto-number" aria-hidden="true">01</span>
-          </div>
+          <img class="hero__photo" src="assets/omar-cutout.webp" alt="" width="590" height="747">
+          <img class="float-shot float-shot--a" src="assets/wall/olla-2.jpg" alt="" width="720" height="450">
+          <img class="float-shot float-shot--b" src="assets/wall/junction-1.jpg" alt="" width="720" height="450">
+          <img class="float-shot float-shot--c" src="assets/wall/voice.jpg" alt="" width="720" height="450">
         </div>
-        <div class="hero__bottom">
-          <div class="hero__location"><span class="hero__coordinate">46°04′ N&nbsp; 11°07′ E</span><span data-copy="hero.location">University of Trento · Italy</span></div>
-          <a class="scroll-cue" href="#about"><span class="scroll-cue__line" aria-hidden="true"></span><span data-copy="hero.scroll">Scroll to explore</span></a>
-          <span class="hero__discipline">SOFTWARE <i>×</i> IDEAS <i>×</i> PEOPLE</span>
+
+        <article class="glass glass--left">
+          <span class="glass__icon" aria-hidden="true"><i></i><i></i><i></i></span>
+          <p class="glass__title" data-i18n="hero.cardA">Top 3 at Hack The Peak.</p>
+          <p class="glass__text" data-i18n="hero.cardAs">A voice agent for Casavo, built solo in seven hours.</p>
+        </article>
+        <article class="glass glass--right">
+          <span class="glass__avatars" aria-hidden="true"><img src="assets/wall/olla-1.jpg" alt=""><img src="assets/wall/olla-3.jpg" alt=""><b>30L</b></span>
+          <p class="glass__title" data-i18n="hero.cardB">30 cum laude in Software Engineering.</p>
+          <p class="glass__text" data-i18n="hero.cardBs">OLLA, a full airport system built with my team.</p>
+        </article>
+
+        <div class="hero__foot">
+          <div class="hero__built">
+            <span data-i18n="hero.built">Where I’ve built</span>
+            <div class="hero__marks"><span>UniTN</span><span>Junction</span><span>Intel</span><span>Casavo</span></div>
+          </div>
+          <p class="hero__motto" data-i18n="hero.motto">Small steps today,<br>bigger things tomorrow.</p>
         </div>
       </section>
 
-      <section class="about section-pad" id="about" aria-labelledby="about-title">
-        <div class="section-head reveal">
-          <p class="section-index"><span>01</span> / <span data-copy="sections.about">A little about me</span></p>
-          <span class="section-note" data-copy="about.note">SMALL STEPS. REAL MOMENTUM.</span>
-        </div>
+      <!-- ABOUT -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <a class="kicker" href="#about"><span>(01)</span><span data-i18n="about.kicker">Who I am</span></a>
+        <h2 class="mega lit" id="about-title" data-i18n="about.title">Small steps,<br>real things.</h2>
+        <p class="about__lead lit-words" data-i18n="about.lead">I learn by building: a robot arm in Finland, a voice agent in seven hours, an airport system with my team and an iOS app I keep polishing.</p>
         <div class="about__grid">
-          <div class="about__copy reveal">
-            <h2 class="display-heading" id="about-title" data-copy="about.title">I like the moment<br>an idea becomes <em>real.</em></h2>
-            <p class="about__lead" data-copy="about.lead">I’m Omar — an engineering student, product tinkerer and lifelong learner based in Trento. I enjoy working across software and design, from the first rough sketch to the details that make a product feel right.</p>
-            <p class="about__body" data-copy="about.body">At university, in a team project or at a hackathon, I’m happiest when there’s something new to understand and something tangible to make. One small improvement at a time.</p>
-            <div class="about__education">
-              <span class="micro-label" data-copy="about.educationLabel">CURRENTLY STUDYING</span>
-              <div><strong data-copy="about.university">University of Trento</strong><span data-copy="about.degree">Computer, Communication and Electronic Engineering</span></div>
-              <span class="education-mark" aria-hidden="true">UNITN<span>↗</span></span>
-            </div>
+          <div class="about__photos">
+            <figure class="photo photo--main"><img src="assets/portrait.jpg" alt="Omar Idrissi at Junction 2026 in Espoo" loading="lazy" width="720" height="911"></figure>
+            <figure class="photo photo--small"><img src="assets/wall/junction-2.jpg" alt="The robot arm station Omar’s team built at Junction 2026" loading="lazy" width="720" height="450"></figure>
           </div>
-          <div class="about__visual reveal">
-            <figure class="portrait-card">
-              <img src="assets/portrait.jpg" alt="Omar Idrissi smiling with arms crossed at Junction 2026 in Espoo, with the robot arm on the table beside him" loading="lazy" width="720" height="911">
-              <figcaption class="portrait-card__caption"><span>OMAR IDRISSI</span><span>JUNCTION <i>•</i> ESPOO 2026</span></figcaption>
-              <span class="portrait-card__stamp" aria-hidden="true">OI</span>
-            </figure>
-            <span class="about__scribble" aria-hidden="true">always<br>learning <span>↘</span></span>
-          </div>
-        </div>
-        <div class="about__facts reveal">
-          <div class="fact"><span class="fact__number" data-count="7">7</span><span class="fact__label" data-copy="about.counterProjects">Projects built</span></div>
-          <div class="fact"><span class="fact__number" data-count="3">3</span><span class="fact__label" data-copy="about.counterHackathons">Hackathons</span></div>
-          <div class="fact"><span class="fact__number" data-count="4">4</span><span class="fact__label" data-copy="about.counterLanguages">Languages</span></div>
-          <div class="languages"><span class="micro-label" data-copy="about.languagesLabel">WORDS I SPEAK</span><div class="language-list"><span>Italian <i>Native</i></span><span>Arabic <i>Native</i></span><span>English <i>C1</i></span><span>German <i>B1</i></span></div></div>
-        </div>
-      </section>
-
-      <section class="work section-pad" id="work" aria-labelledby="work-title">
-        <div class="section-head reveal">
-          <p class="section-index"><span>02</span> / <span data-copy="sections.work">Selected work</span></p>
-          <span class="section-note" data-copy="work.note">SOFTWARE · ROBOTS · VOICE · APPS</span>
-        </div>
-        <div class="work__heading reveal">
-          <h2 class="display-heading" id="work-title" data-copy="work.title">Things I’ve<br>helped <em>bring to life.</em></h2>
-          <p data-copy="work.intro">A full-stack airport system, a robot arm that inspects bricks, a voice agent that never sleeps and an iOS app of my own.</p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card project-card--wide reveal" data-project="olla" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open project details: OLLA Airport System">
-            <div class="project-card__visual project-card__visual--olla">
-              <img class="olla-shot olla-shot--back" src="assets/olla-landing.jpg" alt="OLLA Airport System landing page with flight search" loading="lazy" width="1600" height="1000">
-              <img class="olla-shot olla-shot--front" src="assets/olla-dashboard.jpg" alt="OLLA airport management dashboard" loading="lazy" width="1400" height="875">
-              <span class="project-card__index">01 / 04</span>
-              <span class="project-card__visual-note">30L/30 <i>·</i> UNITN</span>
-              <span class="project-card__peek" aria-hidden="true"><span>↗</span></span>
-            </div>
-            <div class="project-card__meta">
-              <div><p class="project-card__type">UNIVERSITY TEAM PROJECT <i>·</i> FULL STACK</p><h3>OLLA <span>Airport System</span></h3></div>
-              <p class="project-card__description">Flight booking, check-in, cargo, fleet, gates, staff and Stripe payments for a fictional airport. Six role-based dashboards on a FastAPI backend.</p>
-            </div>
-            <ul class="project-card__stack"><li>FastAPI</li><li>JavaScript</li><li>JWT</li><li>Stripe</li><li>UML · Figma</li></ul>
-          </article>
-
-          <article class="project-card project-card--compact reveal" data-project="junction" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open project details: Junction 2026 brick inspection station">
-            <div class="project-card__visual project-card__visual--junction">
-              <img src="assets/junction-detection.jpg" alt="Top camera view of the SO-101 robot arm station, with a detected Duplo brick between the good and defect plates" loading="lazy" width="960" height="540">
-              <span class="project-card__index">02 / 04</span>
-              <span class="project-card__visual-note">INTEL <i>·</i> PHYSICAL AI</span>
-              <span class="scan-line" aria-hidden="true"></span>
-              <span class="project-card__peek" aria-hidden="true"><span>↗</span></span>
-            </div>
-            <div class="project-card__meta">
-              <div><p class="project-card__type">JUNCTION 2026 <i>·</i> ESPOO, FINLAND</p><h3>Byte Vinci <span>Robot inspector</span></h3></div>
-              <p class="project-card__description">An SO-101 arm picks bricks, turns them in front of a camera and sorts the defective ones with anomaly detection.</p>
-            </div>
-            <ul class="project-card__stack"><li>SO-101</li><li>RealSense</li><li>Anomalib</li><li>OpenVINO</li></ul>
-          </article>
-
-          <article class="project-card project-card--compact project-card--voice-card reveal" data-project="casavo" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open project details: Casavo voice front desk">
-            <div class="project-card__visual project-card__visual--voice">
-              <div class="voice" aria-hidden="true">
-                <span class="voice__label"><i></i> LIVE CALL</span>
-                <div class="voice__wave">
-                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-                </div>
-                <p class="voice__line">“Hi, I’d like to sell my flat in Milan…”</p>
-                <ol class="voice__steps"><li>Qualify</li><li>Value</li><li>Book visit</li><li>Dossier</li></ol>
-              </div>
-              <span class="project-card__index">03 / 04</span>
-              <span class="project-card__visual-note badge-top">TOP 3</span>
-              <span class="project-card__peek" aria-hidden="true"><span>↗</span></span>
-            </div>
-            <div class="project-card__meta">
-              <div><p class="project-card__type">HACK THE PEAK <i>·</i> SOLO <i>·</i> 7 HOURS</p><h3>Front desk <span>that never sleeps</span></h3></div>
-              <p class="project-card__description">A voice agent for Casavo that qualifies homeowners, values the property, books an agent visit and hands over a dossier.</p>
-            </div>
-            <ul class="project-card__stack"><li>ElevenLabs</li><li>Lovable</li><li>REST APIs</li></ul>
-          </article>
-
-          <article class="project-card project-card--wide project-card--parcel-card reveal" data-project="parcelwatch" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open project details: ParcelWatch">
-            <div class="project-card__visual project-card__visual--parcel">
-              <div class="parcel" aria-hidden="true">
-                <img class="parcel__icon" src="assets/parcelwatch-icon.png" alt="" loading="lazy" width="320" height="320">
-                <div class="parcel__copy">
-                  <span class="parcel__brand">ParcelWatch</span>
-                  <span class="parcel__tagline">Every delivery, in view.</span>
-                  <div class="parcel__stats"><span><b>135</b> carriers recognised</span><span><b>150+</b> automated tests</span><span><b>iOS 26</b> Liquid Glass</span></div>
-                </div>
-                <span class="parcel__orbit"><i></i></span>
-              </div>
-              <span class="project-card__index">04 / 04</span>
-              <span class="project-card__visual-note">PERSONAL <i>·</i> IN DEVELOPMENT</span>
-              <span class="project-card__peek" aria-hidden="true"><span>↗</span></span>
-            </div>
-            <div class="project-card__meta">
-              <div><p class="project-card__type">MY OWN APP <i>·</i> IOS + SERVER</p><h3>ParcelWatch</h3></div>
-              <p class="project-card__description">Paste a tracking number, a seller’s message or a link: the app finds the carrier and follows the parcel on a map, across every handoff.</p>
-            </div>
-            <ul class="project-card__stack"><li>SwiftUI</li><li>MapKit</li><li>TypeScript</li><li>SQLite</li><li>17TRACK</li></ul>
-          </article>
-        </div>
-
-        <div class="more-work reveal">
-          <div class="more-work__head"><span class="micro-label" data-copy="work.moreLabel">MORE BUILDS</span><span class="micro-label">03</span></div>
-          <button class="more-work__row" type="button" data-project="commutesync" aria-haspopup="dialog"><i>01</i><b>CommuteSync</b><span class="more-work__desc">AI commute planning on Rovereto’s open data</span><span class="more-work__tag">TOP 10</span><span class="more-work__arrow" aria-hidden="true">↗</span></button>
-          <button class="more-work__row" type="button" data-project="morselink" aria-haspopup="dialog"><i>02</i><b>MorseLink</b><span class="more-work__desc">Morse over laser and sound, between two Arduinos</span><span class="more-work__tag">EMBEDDED</span><span class="more-work__arrow" aria-hidden="true">↗</span></button>
-          <button class="more-work__row" type="button" data-project="hexsort" aria-haspopup="dialog"><i>03</i><b>HexSortPuzzle</b><span class="more-work__desc">A hexagon color-sort puzzle for phones</span><span class="more-work__tag">UNITY</span><span class="more-work__arrow" aria-hidden="true">↗</span></button>
-        </div>
-      </section>
-
-      <section class="capabilities section-pad" id="skills" aria-labelledby="skills-title">
-        <div class="section-head reveal">
-          <p class="section-index"><span>03</span> / <span data-copy="sections.skills">What I’m into</span></p>
-          <span class="section-note" data-copy="skills.note">ALWAYS IN PROGRESS</span>
-        </div>
-        <div class="capabilities__grid">
-          <div class="capabilities__intro reveal"><h2 class="display-heading" id="skills-title" data-copy="skills.title">A curious<br>kind of <em>builder.</em></h2><p data-copy="skills.intro">I like crossing boundaries: a little logic, a little visual thinking, and the patience to keep iterating.</p></div>
-          <div class="capabilities__list reveal"><span><i>01</i><b data-copy="skills.one">Software engineering</b><span>↗</span></span><span><i>02</i><b data-copy="skills.two">AI agents & voice AI</b><span>↗</span></span><span><i>03</i><b data-copy="skills.three">Robotics & physical AI</b><span>↗</span></span><span><i>04</i><b data-copy="skills.four">iOS & product building</b><span>↗</span></span><span><i>05</i><b data-copy="skills.five">Embedded systems & IoT</b><span>↗</span></span></div>
-        </div>
-        <div class="marquee" aria-label="Tools I work with: Python, SwiftUI, FastAPI, TypeScript, C++ and Arduino, OpenVINO, ElevenLabs, Figma, Unity">
-          <div class="marquee__track" aria-hidden="true">
-            <span>PYTHON</span><i>✳</i><span>SWIFTUI</span><i>✳</i><span>FASTAPI</span><i>✳</i><span>TYPESCRIPT</span><i>✳</i><span>C++ · ARDUINO</span><i>✳</i><span>OPENVINO</span><i>✳</i><span>ELEVENLABS</span><i>✳</i><span>FIGMA</span><i>✳</i><span>UNITY</span><i>✳</i>
-            <span>PYTHON</span><i>✳</i><span>SWIFTUI</span><i>✳</i><span>FASTAPI</span><i>✳</i><span>TYPESCRIPT</span><i>✳</i><span>C++ · ARDUINO</span><i>✳</i><span>OPENVINO</span><i>✳</i><span>ELEVENLABS</span><i>✳</i><span>FIGMA</span><i>✳</i><span>UNITY</span><i>✳</i>
+          <div class="about__text">
+            <p data-i18n="about.p1">I’m Omar Idrissi, a Computer, Communication and Electronic Engineering student at the University of Trento, taught in English. I like the part of a project where an idea stops being a slide and starts working: software, hardware or both.</p>
+            <p data-i18n="about.p2">I’d rather start early and improve along the way than wait for the perfect plan. Hackathons are where I test that: different teams, tight deadlines, real hardware and real users on the other end of the line.</p>
+            <p class="about__strong" data-i18n="about.strong">Fewer slides, more things that work.</p>
+            <dl class="about__facts">
+              <div><dt data-i18n="about.f1">Projects built</dt><dd data-count="7">7</dd></div>
+              <div><dt data-i18n="about.f2">Hackathons</dt><dd data-count="3">3</dd></div>
+              <div><dt data-i18n="about.f3">Languages</dt><dd data-count="4">4</dd></div>
+            </dl>
+            <p class="about__langs"><span>Italiano</span><span>العربية</span><span>English C1</span><span>Deutsch B1</span></p>
           </div>
         </div>
       </section>
 
-      <section class="journey section-pad" id="journey" aria-labelledby="journey-title">
-        <div class="section-head reveal">
-          <p class="section-index"><span>04</span> / <span data-copy="sections.journey">Along the way</span></p>
-          <span class="section-note" data-copy="journey.note">LEARNING BY MAKING</span>
+      <!-- WORK -->
+      <section class="work" id="work" aria-labelledby="work-title">
+        <a class="kicker kicker--center" href="#work"><span>(02)</span><span data-i18n="work.kicker">Work</span></a>
+        <h2 class="mega lit mega--center" id="work-title" data-i18n="work.title">What I build</h2>
+        <p class="work__intro" data-i18n="work.intro">Four projects I’m proud of, from a university team to a hackathon floor to my own phone.</p>
+
+        <div class="cards">
+          <button class="card" type="button" data-project="olla">
+            <span class="card__media"><img src="assets/olla-landing.jpg" alt="OLLA Airport System landing page" loading="lazy" width="1600" height="1000"></span>
+            <span class="card__body">
+              <span class="card__top"><b>OLLA Airport System</b><i>/olla</i></span>
+              <span class="card__desc" data-i18n="card.olla">Flights, check-in, cargo, gates, staff and Stripe payments for a fictional airport. Six role-based dashboards.</span>
+              <span class="card__foot"><span data-i18n="card.ollaMeta">Team · 30L/30</span><span class="card__open" data-i18n="card.open">Open</span></span>
+            </span>
+          </button>
+          <button class="card" type="button" data-project="junction">
+            <span class="card__media"><img src="assets/junction-station.jpg" alt="Robot arm station at Junction 2026" loading="lazy" width="1600" height="900"></span>
+            <span class="card__body">
+              <span class="card__top"><b>Robot inspector</b><i>/junction</i></span>
+              <span class="card__desc" data-i18n="card.junction">An SO-101 arm picks Duplo bricks, shows every side to a camera and sorts the defective ones.</span>
+              <span class="card__foot"><span data-i18n="card.junctionMeta">Junction 2026 · Intel challenge</span><span class="card__open" data-i18n="card.open">Open</span></span>
+            </span>
+          </button>
+          <button class="card" type="button" data-project="casavo">
+            <span class="card__media"><img src="assets/wall/voice.jpg" alt="Voice agent visual for the Casavo challenge" loading="lazy" width="720" height="450"></span>
+            <span class="card__body">
+              <span class="card__top"><b>Front desk that never sleeps</b><i>/casavo</i></span>
+              <span class="card__desc" data-i18n="card.casavo">A voice agent that qualifies homeowners, values the property and books a visit with an agent.</span>
+              <span class="card__foot"><span data-i18n="card.casavoMeta">Hack The Peak · Top 3</span><span class="card__open" data-i18n="card.open">Open</span></span>
+            </span>
+          </button>
+          <button class="card" type="button" data-project="parcelwatch">
+            <span class="card__media"><img src="assets/wall/parcel.jpg" alt="ParcelWatch app icon and tagline" loading="lazy" width="720" height="450"></span>
+            <span class="card__body">
+              <span class="card__top"><b>ParcelWatch</b><i>/parcelwatch</i></span>
+              <span class="card__desc" data-i18n="card.parcel">Paste a tracking number or a seller’s message: the app finds the carrier and follows the parcel on a map.</span>
+              <span class="card__foot"><span data-i18n="card.parcelMeta">My own iOS app · in progress</span><span class="card__open" data-i18n="card.open">Open</span></span>
+            </span>
+          </button>
         </div>
-        <div class="journey__grid">
-          <div class="journey__intro reveal"><h2 class="display-heading" id="journey-title" data-copy="journey.title">Good things<br>happen <em>in motion.</em></h2><p data-copy="journey.intro">A few places where ideas, people and deadlines have met.</p></div>
-          <div class="timeline">
-            <article class="timeline-item reveal"><span class="timeline-item__date">NOV 2026 <i>·</i> ESPOO, FINLAND</span><div><h3>Junction 2026</h3><p>Intel Physical AI Challenge with team Byte Vinci. Three days, one robot arm, three cameras and a lot of calibration.</p><span class="timeline-item__tag">HACKATHON <span>↗</span></span></div><span class="timeline-item__dot" aria-hidden="true"></span></article>
-            <article class="timeline-item reveal"><span class="timeline-item__date">SEP 2026 <i>·</i> BOLZANO, ITALY</span><div><h3>Hack The Peak</h3><p>Solo, seven hours, Casavo’s voice front-desk challenge at Museion.</p><span class="timeline-item__tag">TOP 3 <span>★</span></span></div><span class="timeline-item__dot" aria-hidden="true"></span></article>
-            <article class="timeline-item reveal"><span class="timeline-item__date">2026 <i>·</i> UNITN</span><div><h3>Software Engineering</h3><p>OLLA Airport System with my team, from use cases and UML to a working full-stack app.</p><span class="timeline-item__tag">30L/30 <span>✓</span></span></div><span class="timeline-item__dot" aria-hidden="true"></span></article>
-            <article class="timeline-item reveal"><span class="timeline-item__date">ROVERETO, ITALY</span><div><h3>CommuteSync</h3><p>Team VibeCoders: AI commute orchestration built on the city’s open data.</p><span class="timeline-item__tag">TOP 10 <span>↗</span></span></div><span class="timeline-item__dot" aria-hidden="true"></span></article>
-            <article class="timeline-item reveal"><span class="timeline-item__date" data-copy="journey.current">NOW</span><div><h3 data-copy="journey.unitnTitle">University of Trento</h3><p data-copy="journey.unitnText">Computer, Communication and Electronic Engineering, taught in English. Software, networks, electronics and everything in between.</p><span class="timeline-item__tag" data-copy="journey.studentTag">STUDENT <span>↗</span></span></div><span class="timeline-item__dot" aria-hidden="true"></span></article>
+
+        <div class="more">
+          <span class="more__label" data-i18n="work.more">More builds</span>
+          <button class="more__row" type="button" data-project="commutesync"><b>CommuteSync</b><span data-i18n="more.commute">AI commute planning on Rovereto’s open data</span><em>Top 10</em><i aria-hidden="true">↗</i></button>
+          <button class="more__row" type="button" data-project="morselink"><b>MorseLink</b><span data-i18n="more.morse">Morse over laser and sound, between two Arduinos</span><em>Embedded</em><i aria-hidden="true">↗</i></button>
+          <button class="more__row" type="button" data-project="hexsort"><b>HexSortPuzzle</b><span data-i18n="more.hex">A hexagon color-sort puzzle for phones</span><em>Unity</em><i aria-hidden="true">↗</i></button>
+        </div>
+
+        <div class="wall" aria-label="Screenshots and photos from my projects">
+          <div class="wall__row" data-dir="-1">
+            <img src="assets/wall/olla-1.jpg" alt="OLLA landing page" loading="lazy"><img src="assets/wall/junction-1.jpg" alt="Junction station top camera" loading="lazy"><img src="assets/wall/voice.jpg" alt="Casavo voice agent" loading="lazy"><img src="assets/wall/olla-4.jpg" alt="OLLA interactive terminal map" loading="lazy"><img src="assets/wall/morse.jpg" alt="MorseLink" loading="lazy"><img src="assets/wall/junction-5.jpg" alt="A Duplo brick in front of the inspection camera" loading="lazy">
+            <img src="assets/wall/olla-1.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/junction-1.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/voice.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/olla-4.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/morse.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/junction-5.jpg" alt="" aria-hidden="true" loading="lazy">
+          </div>
+          <div class="wall__row" data-dir="1">
+            <img src="assets/wall/parcel.jpg" alt="ParcelWatch" loading="lazy"><img src="assets/wall/olla-2.jpg" alt="OLLA management dashboard" loading="lazy"><img src="assets/wall/commute.jpg" alt="CommuteSync" loading="lazy"><img src="assets/wall/junction-2.jpg" alt="Junction station" loading="lazy"><img src="assets/wall/olla-3.jpg" alt="OLLA airline dashboard" loading="lazy"><img src="assets/wall/hex.jpg" alt="HexSortPuzzle" loading="lazy">
+            <img src="assets/wall/parcel.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/olla-2.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/commute.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/junction-2.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/olla-3.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/wall/hex.jpg" alt="" aria-hidden="true" loading="lazy">
           </div>
         </div>
       </section>
 
-      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
-        <div class="contact__top reveal">
-          <p class="section-index"><span>05</span> / <span data-copy="sections.contact">Say hello</span></p>
-          <span class="section-note" data-copy="contact.note">OPEN TO GOOD CONVERSATIONS</span>
+      <!-- JOURNEY -->
+      <section class="journey" id="journey" aria-labelledby="journey-title">
+        <a class="kicker" href="#journey"><span>(03)</span><span data-i18n="journey.kicker">Journey</span></a>
+        <h2 class="mega lit" id="journey-title" data-i18n="journey.title">Along<br>the way</h2>
+        <ol class="timeline">
+          <li><span class="t__date" data-i18n="t1.date">Nov 2026 · Espoo</span><b>Junction 2026</b><span class="t__text" data-i18n="t1.text">Intel Physical AI Challenge with team Byte Vinci.</span><em data-i18n="t.hack">Hackathon</em></li>
+          <li><span class="t__date" data-i18n="t2.date">Sep 2026 · Bolzano</span><b>Hack The Peak</b><span class="t__text" data-i18n="t2.text">Solo, seven hours, Casavo’s voice front-desk challenge.</span><em>Top 3</em></li>
+          <li><span class="t__date">2026 · UniTN</span><b>Software Engineering</b><span class="t__text" data-i18n="t3.text">OLLA Airport System, from use cases and UML to a working app.</span><em>30L/30</em></li>
+          <li><span class="t__date">Rovereto</span><b>CommuteSync</b><span class="t__text" data-i18n="t4.text">Team VibeCoders, AI on the city’s open data.</span><em>Top 10</em></li>
+          <li><span class="t__date" data-i18n="t5.date">Now · Trento</span><b data-i18n="t5.title">University of Trento</b><span class="t__text" data-i18n="t5.text">Computer, Communication and Electronic Engineering.</span><em data-i18n="t5.tag">Student</em></li>
+        </ol>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <a class="kicker kicker--center" href="#contact"><span>(04)</span><span data-i18n="contact.kicker">Contact</span></a>
+        <p class="contact__pre" data-i18n="contact.pre">Let’s start</p>
+        <h2 class="mega lit mega--center" id="contact-title" data-i18n="contact.title">Got a hard<br>problem?</h2>
+        <p class="contact__text" data-i18n="contact.text">Internships, projects, a hackathon team that needs one more person. Write to me and tell me what you’re building.</p>
+        <a class="pill pill--light pill--big" href="mailto:omaridrissiwork@gmail.com"><span>omaridrissiwork@gmail.com</span><span class="pill__arrow" aria-hidden="true">→</span></a>
+        <div class="contact__links">
+          <a href="https://www.linkedin.com/in/omareljaouhariidrissi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/omaridrissii" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
-        <div class="contact__content reveal">
-          <p class="contact__overline" data-copy="contact.overline">Have a question, a project, or a good problem?</p>
-          <h2 id="contact-title" class="contact__title"><span data-copy="contact.title">Let’s make</span><br><em data-copy="contact.titleEm">something matter.</em></h2>
-          <a class="contact__email magnetic" href="https://www.linkedin.com/in/omareljaouhariidrissi/" target="_blank" rel="noopener">Message me on LinkedIn<span aria-hidden="true">↗</span></a>
-          <div class="contact__links"><a href="https://github.com/omaridrissii" target="_blank" rel="noopener">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/omareljaouhariidrissi/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a><span data-copy="contact.based">Based in Trento, Italy</span></div>
-        </div>
-        <footer class="footer">
-          <div class="footer__motto"><span class="footer__overline" data-copy="footer.overline">A REMINDER, AND A BEGINNING</span><p>Sic parvis <em>magna.</em></p><span class="footer__translation" data-copy="hero.translation">Greatness from small beginnings</span></div>
-          <div class="footer__bottom"><a class="brand brand--footer" href="#top"><span class="brand__mark" aria-hidden="true"><i></i></span><span class="brand__name">Omar Idrissi</span></a><span>© <span id="year">2026</span> OMAR IDRISSI</span><a href="#top" class="back-top"><span data-copy="footer.top">Back to the beginning</span><span aria-hidden="true">↑</span></a></div>
-        </footer>
       </section>
     </main>
 
-    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
-      <form method="dialog"><button class="project-dialog__close" aria-label="Close project details">×</button></form>
-      <figure class="project-dialog__media" id="dialog-media" hidden><img id="dialog-image" alt=""><figcaption id="dialog-caption"></figcaption></figure>
-      <div class="project-dialog__body">
-        <p class="project-dialog__eyebrow" id="dialog-category"></p>
-        <h2 id="dialog-title"></h2>
-        <p class="project-dialog__description" id="dialog-description"></p>
-        <ul class="project-dialog__points" id="dialog-points"></ul>
-        <div class="project-dialog__details">
-          <div><span class="micro-label" data-copy="dialog.role">MY ROLE</span><p id="dialog-role"></p></div>
-          <div><span class="micro-label" data-copy="dialog.focus">OUTCOME</span><p id="dialog-focus"></p></div>
+    <footer class="footer">
+      <p class="footer__big" aria-hidden="true">SIC PARVIS MAGNA</p>
+      <div class="footer__row">
+        <span>© <span id="year">2026</span> Omar Idrissi</span>
+        <span data-i18n="footer.where">Trento, Italy</span>
+        <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+      <button class="sheet__close" type="button" aria-label="Close">×</button>
+      <figure class="sheet__media" id="sheet-media"><img id="sheet-img" alt=""></figure>
+      <div class="sheet__body">
+        <p class="sheet__cat" id="sheet-cat"></p>
+        <h2 id="sheet-title"></h2>
+        <p class="sheet__desc" id="sheet-desc"></p>
+        <ul class="sheet__points" id="sheet-points"></ul>
+        <div class="sheet__meta">
+          <div><span data-i18n="sheet.role">My role</span><p id="sheet-role"></p></div>
+          <div><span data-i18n="sheet.outcome">Outcome</span><p id="sheet-outcome"></p></div>
         </div>
-        <div class="project-dialog__tags" id="dialog-tags"></div>
-        <div class="project-dialog__links" id="dialog-links"></div>
+        <div class="sheet__tags" id="sheet-tags"></div>
+        <div class="sheet__links" id="sheet-links"></div>
       </div>
     </dialog>
   </body>
