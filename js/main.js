@@ -1,8 +1,8 @@
 /* Omar Idrissi — portfolio. Copy lives in `copy` and `projects` (EN + IT). */
 
 const REPOS = {
-  olla: "https://github.com/lucabottelli/olla-system",
-  junction: "https://github.com/lucabottelli/junction-2026"
+  olla: "https://github.com/omaridrissii/olla-system",
+  junction: "https://github.com/omaridrissii/junction-2026"
 };
 
 const copy = {
